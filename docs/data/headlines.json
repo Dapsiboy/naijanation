@@ -1,38 +1,582 @@
 {
-  "last_updated": "2026-12-27T21:50:27.232381+00:00",
-  "next_update": "2026-12-27T22:50:27.232381+00:00",
+  "last_updated": "2026-12-28T01:55:11.828374+00:00",
+  "next_update": "2026-12-28T02:55:11.828374+00:00",
   "general_news": [
     {
-      "title": "EPL: Chelsea await João Pedro injury update after hat-trick return",
-      "url": "https://punchng.com/epl-chelsea-await-joao-pedro-injury-update-after-hat-trick-return/?utm_source=rss.punchng.com&utm_medium=web",
+      "title": "Hollywood inches towards acceptance of AI",
+      "url": "https://www.vanguardngr.com/2026/12/hollywood-inches-towards-acceptance-of-ai/",
+      "source": "Vanguard",
+      "published": "2026-12-28T01:53:39+00:00",
+      "summary": "Martin Scorsese, Darren Aronofsky and Timur Bekmambetov have already embraced versions of AI, while David Fincher and Steven Soderbergh have spoken about how they used it \nThe post Hollywood inches towards acceptance of AI appeared first on Vanguard News.",
+      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2017/08/Hollywood.png"
+    },
+    {
+      "title": "Israel’s Prime Minister Eisenkot Vows ‘Firm Hand’ After Violence at Netanyahu Rally",
+      "url": "https://www.tvcnews.tv/israels-prime-minister-eisenkot-vows-firm-hand-after-violence-at-netanyahu-rally/",
+      "source": "TVC News",
+      "published": "2026-12-28T01:45:38+00:00",
+      "summary": "Israel’s Prime Minister Gadi Eisenkot has vowed to respond to violence with a “firm hand” after supporters of his predecessor, Benjamin Netanyahu, clashed with police in Tel Aviv. Eisenkot said on Sunday that Israel would not tolerate violence, The Associated Press news agency reported. The protests",
+      "image": ""
+    },
+    {
+      "title": "Tech firms turn to high seas to set up data centres",
+      "url": "https://www.vanguardngr.com/2026/12/tech-firms-turn-to-high-seas-to-set-up-data-centres/",
+      "source": "Vanguard",
+      "published": "2026-12-28T01:43:50+00:00",
+      "summary": "As early as 2015, Microsoft operated an underwater data center, but it ran on electricity generated on land. The experiment ended in 2020  \nThe post Tech firms turn to high seas to set up data centres appeared first on Vanguard News.",
+      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2018/02/data-centre3.jpg"
+    },
+    {
+      "title": "BORDER CONTROL AND ILLEGAL ARMS",
+      "url": "https://www.thisdaylive.com/2026/12/28/border-control-and-illegal-arms/",
+      "source": "ThisDay",
+      "published": "2026-12-28T01:30:39+00:00",
+      "summary": "The Nigeria Customs is on the right path in stemming border insecurity On 8 July this year, a container arrived at the Tin Can Island Port in Lagos aboard the",
+      "image": ""
+    },
+    {
+      "title": "TFF, Gaziantep mourn ex-Olympic Eagles player Bitok",
+      "url": "https://punchng.com/tff-gaziantep-mourn-ex-olympic-eagles-player-bitok/?utm_source=rss.punchng.com&utm_medium=web",
       "source": "Punch",
-      "published": "2026-12-27T22:13:48+00:00",
-      "summary": "Chelsea await an update on João Pedro&#8217;s knee injury after he scored a hat-trick in the 3–1 Premier League win over Coventry City, manager Xabi Alonso says.\n\nRead More: https://punchng.com/epl-chelsea-await-joao-pedro-injury-update-after-hat-trick-return/",
+      "published": "2026-12-28T01:29:52+00:00",
+      "summary": "The Turkish Football Federation and Gaziantep have paid tribute to former Nigerian defender Stephen Bitok, 26, confirmed dead after collapsing in Jos.\n\nRead More: https://punchng.com/tff-gaziantep-mourn-ex-olympic-eagles-player-bitok/",
       "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
     },
     {
-      "title": "Tems makes history as second song crosses one billion streams",
-      "url": "https://punchng.com/tems-makes-history-as-second-song-crosses-one-billion-streams/?utm_source=rss.punchng.com&utm_medium=web",
+      "title": "2027 Elections: No political ambition worth Nigeria’s peace, party leaders warn",
+      "url": "https://www.vanguardngr.com/2026/12/2027-elections-no-political-ambition-worth-nigerias-peace-party-leaders-warn/",
+      "source": "Vanguard",
+      "published": "2026-12-28T01:29:18+00:00",
+      "summary": "Leaders have wanred politicians against allowing their ambitions to plunge Nigeria into violence and division ahead of 2027 general elections\nThe post 2027 Elections: No political ambition worth Nigeria’s peace, party leaders warn appeared first on Vanguard News.",
+      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/10/Election-violence.jpg"
+    },
+    {
+      "title": "Saudi Pro League’s Al-Shabab Dismiss Onuachu Transfer Claims",
+      "url": "https://www.thisdaylive.com/2026/12/28/saudi-pro-leagues-al-shabab-dismiss-onuachu-transfer-claims/",
+      "source": "ThisDay",
+      "published": "2026-12-28T01:27:41+00:00",
+      "summary": "Duro Ikhazuagbewith agency report Paul Onuachu’s reported switch to the Saudi Arabia’s Pro League in January has hit a bad patch as Al-Shabab have dismissed reports linking them with a",
+      "image": ""
+    },
+    {
+      "title": "Handball: Rima Strikers eye more success after maiden league title",
+      "url": "https://punchng.com/handball-rima-strikers-eye-more-success-after-maiden-league-title/?utm_source=rss.punchng.com&utm_medium=web",
       "source": "Punch",
-      "published": "2026-12-27T22:10:57+00:00",
-      "summary": "Tems becomes the first African female artiste with two songs above one billion Spotify streams after Raindance with Dave crossed the milestone.\n\nRead More: https://punchng.com/tems-makes-history-as-second-song-crosses-one-billion-streams/",
+      "published": "2026-12-28T01:26:41+00:00",
+      "summary": "Rima Strikers of Sokoto, new Ardova Handball Premier League champions, target more glory at the Customs Handball Super 4 Championship in Abuja next month.\n\nRead More: https://punchng.com/handball-rima-strikers-eye-more-success-after-maiden-league-title/",
       "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
     },
     {
-      "title": "Pochettino backs Rashford ‘quality’ to dig Man Utd out of trouble",
-      "url": "https://punchng.com/pochettino-backs-rashford-quality-to-dig-man-utd-out-of-trouble/?utm_source=rss.punchng.com&utm_medium=web",
+      "title": "Man Utd Climb Out of Drop Zone, Cry’Palace Hold Arsenal",
+      "url": "https://www.thisdaylive.com/2026/12/28/man-utd-climb-out-of-drop-zone-crypalace-hold-arsenal/",
+      "source": "ThisDay",
+      "published": "2026-12-28T01:26:03+00:00",
+      "summary": "Manchester United climbed out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford. They had arrived",
+      "image": ""
+    },
+    {
+      "title": "LSFA Caps Chairman’s Tenure, Fixes 2027 Elections",
+      "url": "https://www.thisdaylive.com/2026/12/28/lsfa-caps-chairmans-tenure-fixes-2027-elections/",
+      "source": "ThisDay",
+      "published": "2026-12-28T01:24:05+00:00",
+      "summary": "The Lagos State Football Association (LSFA) has approved a maximum of two four-year terms for its chairman, while fixing March and April 2027 for elections into its Divisional Football Associations",
+      "image": ""
+    },
+    {
+      "title": "Fernandez earns Hutton’s praise after Rangers goal",
+      "url": "https://punchng.com/fernandez-earns-huttons-praise-after-rangers-goal/?utm_source=rss.punchng.com&utm_medium=web",
       "source": "Punch",
-      "published": "2026-12-27T22:02:36+00:00",
-      "summary": "Mauricio Pochettino says Marcus Rashford can be decisive in Man Utd&#8217;s relegation fight after his first goal in over two years in a 2-0 win over Forest.\n\nRead More: https://punchng.com/pochettino-backs-rashford-quality-to-dig-man-utd-out-of-trouble/",
+      "published": "2026-12-28T01:23:36+00:00",
+      "summary": "Alan Hutton hails Super Eagles defender Emmanuel Fernandez&#8217;s outstanding leap as his header opens the scoring in Rangers&#8217; 4-1 win over Kilmarnock.\n\nRead More: https://punchng.com/fernandez-earns-huttons-praise-after-rangers-goal/",
       "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
     },
     {
-      "title": "Ebonyi opposition plots one candidate to challenge APC in 2027",
+      "title": "Mixed Reactions as NPFL Moves Second-Half Resumption to Feb. 14",
+      "url": "https://www.thisdaylive.com/2026/12/28/mixed-reactions-as-npfl-moves-second-half-resumption-to-feb-14/",
+      "source": "ThisDay",
+      "published": "2026-12-28T01:22:39+00:00",
+      "summary": "Clubs participating in the 2026/2027 Nigeria Premier Football League (NPFL)&#160; have received the news of resumption of the second-half of the Nigerian topflight on February 14 with mixed feeling .",
+      "image": ""
+    },
+    {
+      "title": "SACF Finale Holds Today as Organisers Plan Funtime for Kids",
+      "url": "https://www.thisdaylive.com/2026/12/28/sacf-finale-holds-today-as-organisers-plan-funtime-for-kids/",
+      "source": "ThisDay",
+      "published": "2026-12-28T01:20:58+00:00",
+      "summary": "There will be plenty of football, music, fun and lots more at the Igbobi College Football Pitch, Yaba as the Grand Finale of the 2026 edition of the Seyi Akinwunmi",
+      "image": ""
+    },
+    {
+      "title": "Football Administrator, Wife to Be Honoured with Chieftaincy Titles",
+      "url": "https://www.thisdaylive.com/2026/12/28/football-administrator-wife-to-be-honoured-with-chieftaincy-titles/",
+      "source": "ThisDay",
+      "published": "2026-12-28T01:19:34+00:00",
+      "summary": "A Nigerian diplomat and football administrator, Mr Robert Terlumun Bob Akpenpuun, and his wife, Mercy, are set to be honoured with chieftaincy titles in Ihitteaforukwu Ancient Kingdom, Imo State. The",
+      "image": ""
+    },
+    {
+      "title": "Nigeria Election: What Azu Ishiekwene Missed in His Analysis of What Bloomberg and the Pollsters Missed",
+      "url": "https://www.thisdaylive.com/2026/12/28/nigeria-election-what-azu-ishiekwene-missed-in-his-analysis-of-what-bloomberg-and-the-pollsters-missed/",
+      "source": "ThisDay",
+      "published": "2026-12-28T01:17:30+00:00",
+      "summary": "BY&#160;PAUL IBE I have enormous respect for Azu Ishiekwene. He is one of the journalists from whom I learnt the pen profession, and his intellectual depth has never been in",
+      "image": ""
+    },
+    {
+      "title": "AbdulRahman AbdulRazaq: The Quiet Achiever Transforming Kwara",
+      "url": "https://www.thisdaylive.com/2026/12/28/abdulrahman-abdulrazaq-the-quiet-achiever-transforming-kwara/",
+      "source": "ThisDay",
+      "published": "2026-12-28T01:16:03+00:00",
+      "summary": "For over seven years, the Kwara State Governor, AbdulRahman AbdulRazaq, has quietly pursued an ambitious programme of infrastructure renewal, social investment, economic development and institutional reform that is steadily reshaping",
+      "image": ""
+    },
+    {
+      "title": "2026: Recapitalisation, litigations drove insurance industry shake-up",
+      "url": "https://punchng.com/2026-recapitalisation-litigations-drove-insurance-industry-shake-up/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Punch",
+      "published": "2026-12-28T01:15:39+00:00",
+      "summary": "Insurance recapitalisation drew about N1.079tn as 48 insurers and two reinsurers met NAICOM&#8217;s July 2026 deadline, amid licence revocations and court disput\n\nRead More: https://punchng.com/2026-recapitalisation-litigations-drove-insurance-industry-shake-up/",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
+    },
+    {
+      "title": "Steel Minister Drums Support for Tinubu’s Reelection Tasks in 2027",
+      "url": "https://www.thisdaylive.com/2026/12/28/steel-minister-drums-support-for-tinubus-reelection-tasks-in-2027/",
+      "source": "ThisDay",
+      "published": "2026-12-28T01:14:50+00:00",
+      "summary": "Ibrahim Oyewale in LokojaThe Minister of Steel Development, Shuaibu Audu, has urged the people of Kogi State to reciprocate President Tinubu&#8217;s commitment to the state by coming out enmass to deliver",
+      "image": ""
+    },
+    {
+      "title": "Atiku to Niger voters: Resist ballot box snatchers",
+      "url": "https://www.vanguardngr.com/2026/12/atiku-to-niger-voters-resist-ballot-box-snatchers/",
+      "source": "Vanguard",
+      "published": "2026-12-28T01:12:50+00:00",
+      "summary": "“On election day, come out, vote for ADC, and don’t leave after voting. Wait and make sure that what you voted for is confirmed\"\nThe post Atiku to Niger voters: Resist ballot box snatchers   appeared first on Vanguard News.",
+      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/11/Atiku-Abubakar.jpg"
+    },
+    {
+      "title": "Lagos spreads Christmas cheer among hospital patients",
+      "url": "https://punchng.com/lagos-spreads-christmas-cheer-among-hospital-patients/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Punch",
+      "published": "2026-12-28T01:09:33+00:00",
+      "summary": "Lagos State Government presented Christmas gifts to in-patients at General Hospital, Somolu, on behalf of Governor Sanwo-Olu, assuring them of its support.\n\nRead More: https://punchng.com/lagos-spreads-christmas-cheer-among-hospital-patients/",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
+    },
+    {
+      "title": "Festivities: LASG warns hotels, event centres over wastewater disposal",
+      "url": "https://punchng.com/festivities-lasg-warns-hotels-event-centres-over-wastewater-disposal/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Punch",
+      "published": "2026-12-28T01:08:32+00:00",
+      "summary": "The Lagos State Government has warned hotels, restaurants, event centres and residents against discharging untreated wastewater during the festive season.\n\nRead More: https://punchng.com/festivities-lasg-warns-hotels-event-centres-over-wastewater-disposal/",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
+    },
+    {
+      "title": "Budget: Obasa urges scrutiny amid access concerns",
+      "url": "https://punchng.com/budget-obasa-urges-scrutiny-amid-access-concerns/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Punch",
+      "published": "2026-12-28T01:07:30+00:00",
+      "summary": "Lagos Speaker Mudashiru Obasa urges lawmakers to scrutinise MDAs on the 2027 budget as the document remains unavailable to the public.\n\nRead More: https://punchng.com/budget-obasa-urges-scrutiny-amid-access-concerns/",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
+    },
+    {
+      "title": "INEC urges students, Edo residents to participate in elections",
+      "url": "https://punchng.com/inec-urges-students-edo-residents-to-participate-in-elections/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Punch",
+      "published": "2026-12-28T01:04:56+00:00",
+      "summary": "INEC urges students to register ahead of 2027 and Edo residents to join Saturday&#8217;s mock accreditation, as it adds 57,000 BVAS machines.\n\nRead More: https://punchng.com/inec-urges-students-edo-residents-to-participate-in-elections/",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
+    },
+    {
+      "title": "Yuletide: Nigerians slash Christmas spending ahead of post-election uncertainty",
+      "url": "https://www.vanguardngr.com/2026/12/yuletide-nigerians-slash-christmas-spending-ahead-of-post-election-uncertainty/",
+      "source": "Vanguard",
+      "published": "2026-12-28T01:00:22+00:00",
+      "summary": "“Right now, companies are barely keeping their heads above water, and everyone is watching what the government will do after the polls”\nThe post Yuletide: Nigerians slash Christmas spending ahead of post-election uncertainty  appeared first on Vanguard News.",
+      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2025/07/Naira.png"
+    },
+    {
+      "title": "2027: We’ll hold Tinubu responsible for any crisis over Atiku, says ADC",
+      "url": "https://thesun.ng/2027-well-hold-tinubu-responsible-for-any-crisis-over-atiku-says-adc/",
+      "source": "The Sun",
+      "published": "2026-12-28T00:59:17+00:00",
+      "summary": "The National Caucus of the African Democratic Congress (ADC) has said President Bola  Tinubu would bear full responsibility for any political crisis arising from an alleged attempt to prevent former Vice President Atiku Abubakar and other candidates of the party from contesting the 2027 presidential",
+      "image": ""
+    },
+    {
+      "title": "Gulma killing: Kebbi govt faults Atiku’s claim",
+      "url": "https://thesun.ng/gulma-killing-kebbi-govt-faults-atikus-claim/",
+      "source": "The Sun",
+      "published": "2026-12-28T00:58:21+00:00",
+      "summary": "The Kebbi State Government has faulted former Vice President Atiku Abubakar over his comments on the arrest of Alhaji Ibrahim Muhammadu Mera, the ADC senatorial candidate for Kebbi North, in connection with the killing of a 32-year-old man in Gulma.\nThe post Gulma killing: Kebbi govt faults Atiku’s ",
+      "image": ""
+    },
+    {
+      "title": "2027: Atiku in Minna, visits IBB,  promises to end insecurity in Nigeria",
+      "url": "https://thesun.ng/2027-atiku-in-minna-visits-ibb-promises-to-end-insecurity-in-nigeria/",
+      "source": "The Sun",
+      "published": "2026-12-28T00:58:19+00:00",
+      "summary": "The presidential candidate of the African Democratic Congress (ADC) and former vice president, Alhaji Atiku Abubakar’s campaign train touched down in Minna, the Niger State capital, yesterday where he met with the former Military President, General Ibrahim Badamosi Babangida (IBB) at his hill-top Ma",
+      "image": ""
+    },
+    {
+      "title": "2027: Atiku questions Tinubu capacity to govern",
+      "url": "https://thesun.ng/2027-atiku-questions-tinubu-capacity-to-govern/",
+      "source": "The Sun",
+      "published": "2026-12-28T00:57:54+00:00",
+      "summary": "The African Democratic Congress ( ADC) presidential candidate, former Vice President Atiku Abubakar, has questioned the capacity of President Bola Tinubu to govern the country, stating that the demands of presidential campaign appeared overwhelming for the President.\nThe post 2027: Atiku questions T",
+      "image": ""
+    },
+    {
+      "title": "AI films threaten Nollywood’s business model",
+      "url": "https://punchng.com/ai-films-threaten-nollywoods-business-model/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Punch",
+      "published": "2026-12-28T00:56:02+00:00",
+      "summary": "AI-generated films gaining online audiences are intensifying competition for Nollywood, raising concerns over jobs, investments and traditional production.\n\nRead More: https://punchng.com/ai-films-threaten-nollywoods-business-model/",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
+    },
+    {
+      "title": "When deaths from stampede  cause pains across political divides",
+      "url": "https://thesun.ng/when-deaths-from-stampede-cause-pains-across-political-divides/",
+      "source": "The Sun",
+      "published": "2026-12-28T00:55:59+00:00",
+      "summary": "Before daybreak on Christmas Day, men, women and children had begun to converge on Marian Road, Calabar. Word had gone round that rice was to be shared. By late morning, 19 of them were dead. Barely 24 hours later, at the Government House in Bauchi, another crowd surged towards another promise of fe",
+      "image": "https://cdn.thesun.ng/wp-content/uploads/2026/12/Life1-20-300x189.jpg"
+    },
+    {
+      "title": "Nigeria’s 3,060MW power boost threatened by $134m funding gap",
+      "url": "https://thesun.ng/nigerias-3060mw-power-boost-threatened-by-134m-funding-gap/",
+      "source": "The Sun",
+      "published": "2026-12-28T00:55:14+00:00",
+      "summary": "The World Bank has revealed how a sharp rise in costs, poor project planning and Nigeria’s failure to raise $134 million in compensation money derailed plans to expand the national electricity transmission network and deliver an additional 3,060 megawatts of power.\nThe post Nigeria’s 3,060MW power b",
+      "image": ""
+    },
+    {
+      "title": "Kebbi killing: ADC faults arrests, govt alleges political violence",
+      "url": "https://punchng.com/kebbi-killing-adc-faults-arrests-govt-alleges-political-violence/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Punch",
+      "published": "2026-12-28T00:55:00+00:00",
+      "summary": "The Kebbi killing of APC member Nasiru Salihu has sparked a row as ADC faults police arrests and the state government alleges political violence.\n\nRead More: https://punchng.com/kebbi-killing-adc-faults-arrests-govt-alleges-political-violence/",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
+    },
+    {
+      "title": "Expert to NNPC, Indorama: Publish EIA report of proposed $1.65bn Eleme Methanol Plant",
+      "url": "https://tribuneonlineng.com/expert-to-nnpc-indorama-publish-eia-report-of-proposed-1-65bn-eleme-methanol-plant/",
+      "source": "Tribune",
+      "published": "2026-12-28T00:55:00+00:00",
+      "summary": "Beyond the potential risks associated with the proposed plant, the energy expert expressed concern over...\nThe post Expert to NNPC, Indorama: Publish EIA report of proposed $1.65bn Eleme Methanol Plant appeared first on Tribune Online.",
+      "image": "https://tribuneonlineng.com/wp-content/uploads/2025/06/1000101510.jpg"
+    },
+    {
+      "title": "Buratai seeks binding regional security pact after deadly Lake Chad attacks",
+      "url": "https://thesun.ng/buratai-seeks-binding-regional-security-pact-after-deadly-lake-chad-attacks-2/",
+      "source": "The Sun",
+      "published": "2026-12-28T00:50:29+00:00",
+      "summary": "Former Chief of Army Staff (COAS), Lt. Gen. Tukur Yusufu Buratai (retd), has called for a binding regional security agreement among Lake Chad Basin countries to strengthen the fight against terrorism, following the deadly December 2026 attacks on military formations in Chad and Cameroon.\nThe post Bu",
+      "image": ""
+    },
+    {
+      "title": "Local investors help FG deal with budget deficit",
+      "url": "https://www.vanguardngr.com/2026/12/local-investors-help-fg-deal-with-budget-deficit/",
+      "source": "Vanguard",
+      "published": "2026-12-28T00:47:41+00:00",
+      "summary": "Domestic investors have provided most of the funding for 2026 budget, lending N35.3trn through the local debt market in the 11 months to November 2026\nThe post Local investors help FG deal with budget deficit appeared first on Vanguard News.",
+      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2025/05/budget.jpg"
+    },
+    {
+      "title": "Mbah: NDC guber candidate deserves psychiatric evaluation, not litigation",
+      "url": "https://www.vanguardngr.com/2026/12/mbah-ndc-guber-candidate-deserves-psychiatric-evaluation-not-litigation/",
+      "source": "Vanguard",
+      "published": "2026-12-28T00:46:59+00:00",
+      "summary": "Governor of Enugu State, Dr. Peter Mbah, has ruled out any lawsuit against the governorship candidate of the Nigeria Democratic Congress, NDC, in the state, Chinyeaka Ohaa, for his recent widely circulated outbursts against his person, which many consider to be criminally defamatory. Mbah said the o",
+      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2023/06/mbah-1.jpg"
+    },
+    {
+      "title": "NNPC Human Capital Dept bags ISO certification",
+      "url": "https://tribuneonlineng.com/nnpc-human-capital-dept-bags-iso-certification/",
+      "source": "Tribune",
+      "published": "2026-12-28T00:40:00+00:00",
+      "summary": "The Human Capital Management (HCM) Division of the Nigeria National Petroleum Company Limited NNPC (Ltd) has justified its commitment to international best practices, operational efficiency and improved service delivery as it secured the International Organization for Standardization (ISO) 9001:2015",
+      "image": "https://tribuneonlineng.com/wp-content/uploads/2025/10/NNPC-Logo-scaled-e1760532213159.jpg"
+    },
+    {
+      "title": "N8.4bn trapped in 1,187 deceased workers’ RSAs",
+      "url": "https://www.vanguardngr.com/2026/12/n8-4bn-trapped-in-1187-deceased-workers-rsas/",
+      "source": "Vanguard",
+      "published": "2026-12-28T00:29:34+00:00",
+      "summary": "Indications have emerged that no fewer than 1,187 deceased workers have a combined N8.418 billion trapped in their Retirement Savings Accounts RSAs.\nThe post N8.4bn trapped in 1,187 deceased workers’ RSAs appeared first on Vanguard News.",
+      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/06/PENCOM-1200x675-1-1024x576.jpg"
+    },
+    {
+      "title": "Currency outside banks rises 127.7 % in 3 yrs – CBN",
+      "url": "https://www.vanguardngr.com/2026/12/currency-outside-banks-rises-127-7-in-3-yrs-by-cbn/",
+      "source": "Vanguard",
+      "published": "2026-12-28T00:23:02+00:00",
+      "summary": "Currency outside the banking system by Nigerians rose by 127.7% to N5.502 trillion in November 2026 from N2.416 trillion in September 2023\nThe post Currency outside banks rises 127.7 % in 3 yrs &#8211; CBN appeared first on Vanguard News.",
+      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/08/CBN.png"
+    },
+    {
+      "title": "PETAN relaunches seal of quality to boost locally manufactured oil, gas products",
+      "url": "https://tribuneonlineng.com/petan-relaunches-seal-of-quality-to-boost-locally-manufactured-oil-gas-products/",
+      "source": "Tribune",
+      "published": "2026-12-28T00:20:00+00:00",
+      "summary": "The Petroleum Technology Association of Nigeria (PETAN) has relaunched its Seal of Quality initiative to boost the acceptance of locally manufactured oil and gas products, strengthen indigenous suppliers’ competitiveness and reduce reliance on imported products. The initiative is expected to bridge ",
+      "image": "https://tribuneonlineng.com/wp-content/uploads/2026/02/PETAN.webp"
+    },
+    {
+      "title": "Access Bank retains $500m notes, declines January redemption",
+      "url": "https://tribuneonlineng.com/access-bank-retains-500m-notes-declines-january-redemption/",
+      "source": "Tribune",
+      "published": "2026-12-28T00:15:00+00:00",
+      "summary": "Access Bank Plc has decided not to redeem its $500 million perpetual notes when they become eligible for early repayment on January 7, 2027. The bank disclosed this in a notice dated December 18, 2026, sent to the London Stock Exchange and holders of the securities. The notes, known as Additional Ti",
+      "image": "https://tribuneonlineng.com/wp-content/uploads/2023/08/Access-Bank.jpeg"
+    },
+    {
+      "title": "Coastal Highway: Northern youths urge Tinubu to intervene in Umahi-Diaspora row",
+      "url": "https://www.vanguardngr.com/2026/12/coastal-highway-northern-youths-urge-tinubu-to-intervene-in-umahi-diaspora-row/",
+      "source": "Vanguard",
+      "published": "2026-12-28T00:14:00+00:00",
+      "summary": "By Evelyn Usman ABUJA—THE Northern Youths Consultative Forum has urged President Bola Tinubu to intervene in the lingering dispute between the Minister of Works, Senator Dave Umahi, and Nigerians in the Diaspora whose investments were demolished during the realignment of the Lagos-Calabar Coastal Hi",
+      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2024/12/Umahi-e1734172293841.jpeg"
+    },
+    {
+      "title": "Year-end buying lifts Nigerian shares by N7.8trn",
+      "url": "https://thesun.ng/year-end-buying-lifts-nigerian-shares-by-n7-8trn/",
+      "source": "The Sun",
+      "published": "2026-12-28T00:00:33+00:00",
+      "summary": "The Nigerian equities market staged a strong recovery in the week preceding Christmas, adding N7.8 trillion to its market capitalisation as investors increased buying positions in banking and industrial stocks, raising expectations of a year-end Santa rally.\nThe post Year-end buying lifts Nigerian s",
+      "image": ""
+    },
+    {
+      "title": "Premium times and adversarial journalism",
+      "url": "https://thesun.ng/premium-times-and-adversarial-journalism/",
+      "source": "The Sun",
+      "published": "2026-12-28T00:00:13+00:00",
+      "summary": "Let us begin with the present circumstance. Mr Peter Obi, who is set to become the next President of Nigeria, is being harangued and buffeted by sons and daughters of mischief. His familiar traducers made and packaged in the mould of an online newspaper called Premium Times are at it again. They wan",
+      "image": "https://cdn.thesun.ng/wp-content/uploads/2026/12/Mohammed-Idris-Malagi--300x187.jpg"
+    },
+    {
+      "title": "Plateau insecurity: Army chief commends troops of OPEP",
+      "url": "https://thesun.ng/plateau-insecurity-army-chief-commends-troops-of-opep/",
+      "source": "The Sun",
+      "published": "2026-12-27T23:59:56+00:00",
+      "summary": "Chief of Army Staff (COAS), Lt Gen Waidi Shaibu, has commended troops of Operation Enduring Peace (OPEP) for displaying exemplary courage, dedication and sacrifices in safeguarding lives and property in the aftermath of the recent attacks in Barkin Ladi local government area of Plateau State.\nThe po",
+      "image": ""
+    },
+    {
+      "title": "Asake concert: There will be consequences if … —FCCPC",
+      "url": "https://tribuneonlineng.com/asake-concert-there-will-be-consequences-if-fccpc/",
+      "source": "Tribune",
+      "published": "2026-12-27T23:55:00+00:00",
+      "summary": "The Director of Surveillance &#38; Investigation, FCCPC, Boladale Adeyinka, in a television interview, stated that...\nThe post Asake concert: There will be consequences if … —FCCPC appeared first on Tribune Online.",
+      "image": "https://tribuneonlineng.com/wp-content/uploads/2026/02/FCCPC-LOGO-3.jpeg"
+    },
+    {
+      "title": "Why we are taking cybersecurity awareness initiative to schools —MTN Nigeria",
+      "url": "https://tribuneonlineng.com/why-we-are-taking-cybersecurity-awareness-initiative-to-schools-mtn-nigeria/",
+      "source": "Tribune",
+      "published": "2026-12-27T23:45:00+00:00",
+      "summary": "The management of MTN Nigeria has said the company’s decision to train students from nine secondary schools on cybersecurity, at its CyberX program, was informed by the need to help young people develop safer and more responsible digital habits. The company recently trained students on how to identi",
+      "image": "https://tribuneonlineng.com/wp-content/uploads/2025/04/MTN-1.jpg"
+    },
+    {
+      "title": "Bolaji Idowu: Callistus Obinna Regains Freedom After Police Arrest",
+      "url": "https://www.tvcnews.tv/bolaji-idowu-callistus-obinna-regains-freedom-after-police-arrest/",
+      "source": "TVC News",
+      "published": "2026-12-27T23:44:32+00:00",
+      "summary": "Lagos-based hairstylist, Callistus Obinna, has regained his freedom after being arrested for allegedly failing to honour police invitations. Confirming his release to TVC News Senior Correspondent, Ivy Kanu, the Lagos State Commissioner of Police, CP Fatai Tijani, said Obinna was released because th",
+      "image": ""
+    },
+    {
+      "title": "IRS to reject electronic tax returns filed with expired ITINs",
+      "url": "https://tribuneonlineng.com/irs-to-reject-electronic-tax-returns-filed-with-expired-itins/",
+      "source": "Tribune",
+      "published": "2026-12-27T23:40:00+00:00",
+      "summary": "The IRS rules provide that...\nThe post IRS to reject electronic tax returns filed with expired ITINs appeared first on Tribune Online.",
+      "image": "https://tribuneonlineng.com/wp-content/uploads/2026/03/US.jpg"
+    },
+    {
+      "title": "‘That Curse Will Not Work, God Didn’t Give You Such Power’ — Abel Damina Blasts Ibiyeomie Over Feud With Buchi",
+      "url": "https://leadership.ng/that-curse-will-not-work-god-didnt-give-you-such-power-abel-damina-blasts-ibiyeomie-over-feud-with-buchi/",
+      "source": "Leadership",
+      "published": "2026-12-27T23:38:43+00:00",
+      "summary": "Pastor Abel Damina has criticised the use of curses and spiritual threats by religious leaders, insisting that no pastor has the power to place another person under a curse. Damina made the remarks while reacting to the ongoing disagreement between Pastor David Ibiyeomie of Salvation Ministries and ",
+      "image": ""
+    },
+    {
+      "title": "Ayinde Barrister’s Timeless Lessons For Nigerian Politicians",
+      "url": "https://tribuneonlineng.com/ayinde-barristers-timeless-lessons-for-nigerian-politicians/",
+      "source": "Tribune",
+      "published": "2026-12-27T23:30:00+00:00",
+      "summary": "The destruction of billboards by...\nThe post Ayinde Barrister’s Timeless Lessons For Nigerian Politicians appeared first on Tribune Online.",
+      "image": "https://tribuneonlineng.com/wp-content/uploads/2021/03/Letter-to-the-Editor1.jpg"
+    },
+    {
+      "title": "Abiodun warns youths against political violence, calls for peace",
+      "url": "https://www.premiumtimesng.com/news/935189-abiodun-warns-youths-against-political-violence-calls-for-peace.html",
+      "source": "Premium Times",
+      "published": "2026-12-27T23:18:19+00:00",
+      "summary": "The governor said that Ogun’s development must transcend individual political ambitions\nThe post Abiodun warns youths against political violence, calls for peace appeared first on Premium Times Nigeria.",
+      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/d16c80f6-7795-4736-9435-baf80f521320.jpeg?fit=1080%2C720&amp;ssl=1"
+    },
+    {
+      "title": "Bakura has benefited from projects in health, education, infrastructure, security worth N30bn- Gov Lawal",
+      "url": "https://www.premiumtimesng.com/promoted/935184-bakura-has-benefited-from-projects-in-health-education-infrastructure-security-worth-n30bn-gov-lawal.html",
+      "source": "Premium Times",
+      "published": "2026-12-27T23:16:27+00:00",
+      "summary": "The governor urged the people of Bakura to vote for the APC from top to bottom in the upcoming general election.\nThe post Bakura has benefited from projects in health, education, infrastructure, security worth N30bn- Gov Lawal appeared first on Premium Times Nigeria.",
+      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/51297a6e-a26e-4972-b87a-c8a354df5236-1.jpeg?fit=1080%2C719&amp;ssl=1"
+    },
+    {
+      "title": "LaPRIGA 2026 provides practitioners renewed responsibility to innovate, raise professional standards—Lagos NIPR boss",
+      "url": "https://tribuneonlineng.com/lapriga-2026-provides-practitioners-renewed-responsibility-to-innovate-raise-professional-standards-lagos-nipr-boss/",
+      "source": "Tribune",
+      "published": "2026-12-27T23:15:00+00:00",
+      "summary": "Chairman of the Lagos State Chapter of the Nigerian Institute of Public Relations (NIPR), Dr. Samuel Ayetutu, has described the 2026 edition of the Lagos Public Relations Industry Gala and Awards (LaPRIGA), as presenting the opportunity for stakeholders in the industry to innovate, raise professiona",
+      "image": "https://tribuneonlineng.com/wp-content/uploads/2025/07/NIPR-2-1.jpeg"
+    },
+    {
+      "title": "Vitafoam’s profit jumps 50% to N21.78bn, proposes N7.96bn dividend",
+      "url": "https://tribuneonlineng.com/vitafoams-profit-jumps-50-to-n21-78bn-proposes-n7-96bn-dividend/",
+      "source": "Tribune",
+      "published": "2026-12-27T23:12:00+00:00",
+      "summary": "Vitafoam Nigeria Plc has recorded a 50 percent increase in profit after tax to N21.78 billion for the financial year ended September 30, 2026, compared with N14.54 billion reported in the corresponding period of 2025, reflecting improved profitability despite a relatively modest increase in revenue.",
+      "image": "https://tribuneonlineng.com/wp-content/uploads/2022/08/vitafoam.jpg"
+    },
+    {
+      "title": "Buratai calls for stronger regional cooperation against terrorists",
+      "url": "https://pmnewsnigeria.com/2026/12/27/buratai-calls-for-stronger-regional-cooperation-against-terrorists/",
+      "source": "PM News",
+      "published": "2026-12-27T22:58:39+00:00",
+      "summary": "The Lake Chad Basin will not be secured by another communiqué. It will be secured when cooperation is binding, funding is predictable, intelligence is verified and actionable, communities are contracted as partners, shared enablers are pooled, and political will is measured in public.",
+      "image": ""
+    },
+    {
+      "title": "Akume Directs Ministers To Publicise Tinubu’s Achievements",
+      "url": "https://leadership.ng/akume-directs-ministers-to-publicise-tinubus-achievements/",
+      "source": "Leadership",
+      "published": "2026-12-27T22:36:55+00:00",
+      "summary": "Secretary to the Government of the Federation (SGF), Senator George Akume has urged ministers and members of the Federal Executive Council (FEC) to intensify efforts to publicise the achievements, policies and programmes of President Bola Tinubu’s administration. Akume said effective communication w",
+      "image": ""
+    },
+    {
+      "title": "Solomon Buchi Faults Pastor Bolaji’s Handling Of Allegations",
+      "url": "https://leadership.ng/solomon-buchi-faults-pastor-bolajis-handling-of-allegations/",
+      "source": "Leadership",
+      "published": "2026-12-27T22:11:14+00:00",
+      "summary": "Writer and social commentator, Solomon Buchi, has expressed disappointment with Pastor Bolaji Idowu’s handling of the allegations against him, questioning the pastor’s body language, tone and approach to addressing the controversy. Buchi, in a reaction to Idowu’s recent public statement, said the ma",
+      "image": ""
+    },
+    {
+      "title": "Nigerian Politics In 2026: The Politics of Power",
+      "url": "https://www.channelstv.com/2026/12/27/nigerian-politics-in-2026-the-politics-of-power/",
+      "source": "Channels TV",
+      "published": "2026-12-27T22:02:53+00:00",
+      "summary": "How defections, opposition realignments, electoral reforms and declining public confidence shaped Nigeria’s road to 2027.\nA Channels Television Special Report &#124; Part One.\nThe post Nigerian Politics In 2026: The Politics of Power appeared first on Channels Television.",
+      "image": "https://www.channelstv.com/wp-content/uploads/2026/12/Tinubu-APC-governors-2-150x150.jpg"
+    },
+    {
+      "title": "Disasi Scores Late Equaliser As Struggling Palace Hold Arsenal To A Draw",
+      "url": "https://www.channelstv.com/2026/12/27/disasi-scores-late-equaliser-as-struggling-palace-hold-arsenal-to-a-draw/",
+      "source": "Channels TV",
+      "published": "2026-12-27T22:00:21+00:00",
+      "summary": "The Gunners are four points clear at the top of the table after second-placed Manchester City's win at Newcastle on Saturday.\nThe post Disasi Scores Late Equaliser As Struggling Palace Hold Arsenal To A Draw appeared first on Channels Television.",
+      "image": "https://www.channelstv.com/wp-content/uploads/2026/12/Palace-150x150.jpg"
+    },
+    {
+      "title": "Niger Police warn against unsafe festive season giveaways, direct organisers to notify command",
+      "url": "https://dailypost.ng/2026/12/27/niger-police-warn-against-unsafe-festive-season-giveaways-direct-organisers-to-notify-command/",
+      "source": "Daily Post",
+      "published": "2026-12-27T21:56:56+00:00",
+      "summary": "The Niger State Police Command has directed organisers of festive season giveaways, charity outreaches and empowerment programmes to notify the police ahead of their events to enable adequate security arrangements and prevent crowd-related incidents. The directive follows an order by the Inspector-G",
+      "image": "https://dailypost.ng/wp-content/uploads/2024/04/nigeria-Police-Policeeeee.jpg"
+    },
+    {
+      "title": "Nigeria under siege – NDC accuses Tinubu of complicity in insecurity",
+      "url": "https://dailypost.ng/2026/12/27/nigeria-under-siege-ndc-accuses-tinubu-of-complicity-in-insecurity/",
+      "source": "Daily Post",
+      "published": "2026-12-27T21:55:00+00:00",
+      "summary": "The Nigeria Democratic Congress, NDC, has called on President Bola Tinubu to respond to allegations that powerful individuals within the government are involved in Nigeria’s worsening insecurity or to leave office. The party said millions of Nigerians could not travel to celebrate Christmas with the",
+      "image": "https://dailypost.ng/wp-content/uploads/2026/09/NDC.jpg"
+    },
+    {
+      "title": "EPL table: Arsenal's lead at top cut to 4pts after Crystal Palace",
+      "url": "https://dailypost.ng/2026/12/27/epl-table-arsenals-lead-at-the-top-cut-to-4pts-after-crystal-palace/",
+      "source": "Daily Post",
+      "published": "2026-12-27T21:53:48+00:00",
+      "summary": "Arsenal's lead at the top of the Premier League has been cut to four points, after they played out a 1-1 draw with Crystal Palace on Sunday evening. The Gunners watched as Manchester City reduced the gap with a 2-1 win at Newcastle on Saturday. Mikel Arteta's men looked to have restored the six-poin",
+      "image": "https://dailypost.ng/wp-content/uploads/2026/01/Arsenal-lo.png"
+    },
+    {
+      "title": "NDC Receives Certified Copy Of Kano Court Judgement, Suspends Protest",
+      "url": "https://leadership.ng/ndc-receives-certified-copy-of-kano-court-judgement-suspends-protest/",
+      "source": "Leadership",
+      "published": "2026-12-27T21:52:46+00:00",
+      "summary": "The Kano State chapter of the National Democratic Congress (NDC) has received the certified copy of the Federal High Court judgement it had been demanding in connection with its governorship candidate, Comrade Aminu Abdussalam Gwarzo. The development has prompted the party to suspend its planned pro",
+      "image": ""
+    },
+    {
+      "title": "Zamfara guards reportedly kill 16 bandits in multiple encounters",
+      "url": "https://dailypost.ng/2026/12/27/zamfara-guards-reportedly-kill-16-bandits-in-multiple-encounters/",
+      "source": "Daily Post",
+      "published": "2026-12-27T21:52:00+00:00",
+      "summary": "The Zamfara Community Protection Guards, ZCPG, have reportedly killed about 16 suspected bandits during several encounters in Gusau Local Government Area of Zamfara State. Security analyst Bakatsine disclosed this in a post on his X account, saying the clashes occurred around Fegin Mahe and Fegin Ka",
+      "image": "https://dailypost.ng/wp-content/uploads/2025/07/Zamfara-state.jpg"
+    },
+    {
+      "title": "Kano groups demand probe of Kwankwaso over alleged court invasion",
+      "url": "https://dailypost.ng/2026/12/27/kano-groups-demand-probe-of-kwankwaso-over-alleged-court-invasion/",
+      "source": "Daily Post",
+      "published": "2026-12-27T21:50:25+00:00",
+      "summary": "A coalition of human rights and civil society organisations has called for the investigation and prosecution of Mustapha Rabiu Kwankwaso over an alleged invasion of the Federal High Court in Kano. Kwankwaso is the running mate to the Nigeria Democratic Congress, NDC, governorship candidate in Kano S",
+      "image": "https://dailypost.ng/cms-api/media/file/Mustapha%20Rabiu%20Kwankwaso.jpg"
+    },
+    {
+      "title": "NDC suspends planned protest over Kano governorship court judgement",
+      "url": "https://dailypost.ng/2026/12/27/ndc-suspends-planned-protest-over-kano-governorship-court-judgement/",
+      "source": "Daily Post",
+      "published": "2026-12-27T21:49:29+00:00",
+      "summary": "The Kano State chapter of the Nigeria Democratic Congress, NDC, has suspended its planned protest over the alleged refusal to provide its governorship candidate, Comrade Aminu Abdussalam Gwarzo, with a copy of the judgement delivered by the Federal High Court in Kano. The Director of the NDC Kano Go",
+      "image": "https://dailypost.ng/wp-content/uploads/2026/09/NDC.jpg"
+    },
+    {
+      "title": "We did not endorse any organisation to represent us - League of imams, alfas",
+      "url": "https://dailypost.ng/2026/12/27/we-did-not-endorse-any-organisation-to-represent-us-league-of-imams-alfas/",
+      "source": "Daily Post",
+      "published": "2026-12-27T21:48:43+00:00",
+      "summary": "The League of Imams and Alfas in Yorubaland (Rabitah) has declared that it did not endorse any organisation to speak or represent it in any forum. The organisation made this declaration in a statement signed by its General Secretary, Sheikh Mustopha Adewale Hossein. The statement was made available ",
+      "image": "https://dailypost.ng/cms-api/media/file/1000393807.jpg"
+    },
+    {
+      "title": "Fire destroys shops at Potiskum markets in Yobe",
+      "url": "https://dailypost.ng/2026/12/27/fire-destroys-shops-at-potiskum-markets-in-yobe/",
+      "source": "Daily Post",
+      "published": "2026-12-27T21:47:45+00:00",
+      "summary": "A fire outbreak has occurred at the Yan Magani and Yan Itace markets in Potiskum Local Government Area of Yobe State, destroying property before firefighters brought the blaze under control. The Potiskum Zonal Commander of the Yobe State Fire Service, Usman Ibrahim, disclosed this in a statement iss",
+      "image": "https://dailypost.ng/wp-content/uploads/2025/07/Yobe-State-map-1.jpg"
+    },
+    {
+      "title": "'I have no regret supporting Peter Obi' - Comedian AY",
+      "url": "https://dailypost.ng/2026/12/27/i-have-no-regret-supporting-peter-obi-comedian-ay/",
+      "source": "Daily Post",
+      "published": "2026-12-27T21:46:30+00:00",
+      "summary": "Nigerian comedian and actor, AY Makun, has spoken about his continued support for Nigerian Democratic Congress, NDC, presidential candidate, Peter Obi, despite the challenges and criticism associated with his political stance. AY suggested that his support for Obi had attracted attention, claiming t",
+      "image": "https://dailypost.ng/wp-content/uploads/2025/05/Ayodeji-Richard-Makun-AY.jpeg"
+    },
+    {
+      "title": "Ebonyi opposition plots one candidate  plan to challenge APC in 2027",
       "url": "https://pmnewsnigeria.com/2026/12/27/ebonyi-opposition-plots-one-candidate-to-challenge-apc-in-2027/",
       "source": "PM News",
       "published": "2026-12-27T21:45:21+00:00",
       "summary": "“We call on security agencies in the state to be alive to their responsibilities, as we have the capacity to protect ourselves if we are not protected,” he said.",
       "image": ""
+    },
+    {
+      "title": "Gombe Police outline safety measures for public gatherings",
+      "url": "https://dailypost.ng/2026/12/27/gombe-police-outline-safety-measures-for-public-gatherings/",
+      "source": "Daily Post",
+      "published": "2026-12-27T21:44:57+00:00",
+      "summary": "The Gombe State Police Command has outlined safety measures for organisers of public gatherings and palliative distribution exercises to prevent stampedes and ensure the protection of participants. The measures were contained in a statement issued by the command’s spokesperson, DSP Buhari Abdullahi ",
+      "image": "https://dailypost.ng/wp-content/uploads/2026/06/Nigerian-Police.jpg"
     },
     {
       "title": "2027: Nobody Needs Court To Take Atiku Out Of Election, He’s Been Losing – Oshiomhole",
@@ -51,22 +595,6 @@
       "image": ""
     },
     {
-      "title": "NDC accuses APC of sponsoring campaign to undermine Obi-Kwankwaso ticket",
-      "url": "https://www.vanguardngr.com/2026/12/ndc-accuses-apc-of-sponsoring-campaign-to-undermine-obi-kwankwaso-ticket/",
-      "source": "Vanguard",
-      "published": "2026-12-27T21:24:10+00:00",
-      "summary": "The Nigerian Democratic Congress (NDC) National Campaign Council has accused the All Progressives Congress (APC) of sponsoring a coordinated media campaign to undermine the presidential ambition of Peter Obi and Rabiu Kwankwaso ahead of the 2027 general election.\nThe post NDC accuses APC of sponsori",
-      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/12/APC-NDC-1024x614.jpg"
-    },
-    {
-      "title": "PDP calls for probe into Ebonyi stampede that killed 12",
-      "url": "https://punchng.com/pdp-calls-for-probe-into-ebonyi-stampede-that-killed-12/?utm_source=rss.punchng.com&utm_medium=web",
-      "source": "Punch",
-      "published": "2026-12-27T21:21:50+00:00",
-      "summary": "The PDP in Ebonyi has demanded an investigation into the Ezzangbo Christmas giveaway stampede that killed 12, urging accountability and better crowd contro\n\nRead More: https://punchng.com/pdp-calls-for-probe-into-ebonyi-stampede-that-killed-12/",
-      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
-    },
-    {
       "title": "Ajadi donates ₦10m to Lalupon development, promises stronger Senate representation",
       "url": "https://pmnewsnigeria.com/2026/12/27/ajadi-donates-%e2%82%a610m-to-lalupon-development-promises-stronger-senate-representation/",
       "source": "PM News",
@@ -75,36 +603,12 @@
       "image": ""
     },
     {
-      "title": "Pochettino backs Rashford ‘quality’ to dig Man United out of trouble",
-      "url": "https://www.vanguardngr.com/2026/12/pochettino-backs-rashford-quality-to-dig-man-united-out-of-trouble/",
-      "source": "Vanguard",
-      "published": "2026-12-27T21:16:22+00:00",
-      "summary": "Mauricio Pochettino believes Marcus Rashford can be \"decisive\" in Manchester United's battle to avoid relegation from the Premier League after the England international helped dig the Red Devils out of the bottom three on Sunday.\nThe post Pochettino backs Rashford &#8216;quality&#8217; to dig Man Un",
-      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/12/AFP__20261227__E3GE3MU__v1__MidRes__FblEngPrManUtdNottingham-1024x683.jpg"
-    },
-    {
-      "title": "Arsenal held to 1-1 draw by Crystal Palace after late Disasi equaliser",
-      "url": "https://www.vanguardngr.com/2026/12/arsenal-held-to-1-1-draw-by-crystal-palace-after-late-disasi-equaliser/",
-      "source": "Vanguard",
-      "published": "2026-12-27T21:13:30+00:00",
-      "summary": "Arsenal were held to a 1-1 draw by struggling Crystal Palace as Axel Disasi's late equaliser frustrated the Premier League leaders on Sunday.\nThe post Arsenal held to 1-1 draw by Crystal Palace after late Disasi equaliser appeared first on Vanguard News.",
-      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/12/AFP__20261227__E3GL2KC__v1__MidRes__FblEngPrCrystalPalaceArsenal-1024x683.jpg"
-    },
-    {
-      "title": "Lagos speaker demands stronger budget oversight, accountability",
-      "url": "https://punchng.com/lagos-speaker-demands-stronger-budget-oversight-accountability/?utm_source=rss.punchng.com&utm_medium=web",
-      "source": "Punch",
-      "published": "2026-12-27T21:04:40+00:00",
-      "summary": "Lagos Speaker Mudashiru Obasa urges lawmakers to strengthen oversight of the 2027 Budget so public funds deliver real benefits to residents.\n\nRead More: https://punchng.com/lagos-speaker-demands-stronger-budget-oversight-accountability/",
-      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
-    },
-    {
-      "title": "NDC campaign council asks Tinubu to fight insecurity",
-      "url": "https://punchng.com/ndc-campaign-council-asks-tinubu-to-fight-insecurity/?utm_source=rss.punchng.com&utm_medium=web",
-      "source": "Punch",
-      "published": "2026-12-27T21:03:47+00:00",
-      "summary": "The NDC campaign council urges President Tinubu to tackle worsening insecurity or vacate office, citing ACLED figures on conflict-related deaths in Nigeria\n\nRead More: https://punchng.com/ndc-campaign-council-asks-tinubu-to-fight-insecurity/",
-      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
+      "title": "2027: Ex-NANS Presidents Caution Kaduna Against Violence",
+      "url": "https://dailytrust.com/2027-ex-nans-presidents-caution-kaduna-against-violence/",
+      "source": "Daily Trust",
+      "published": "2026-12-27T21:02:58+00:00",
+      "summary": "The Forum of Former Presidents of the National Association of Nigerian Students (FFNP) has cautioned politicians in Kaduna State against electoral violence before, during and after the 2027 elections. The forum warned that the state must not return to the dark days of the 2011 post-election violence",
+      "image": ""
     },
     {
       "title": "Gafar, Okuneye, Joseph To Headline Lagos Sports Stakeholders’ Summit",
@@ -115,12 +619,12 @@
       "image": ""
     },
     {
-      "title": "2027: Ebonyi opposition parties to pick consensus gov candidate",
-      "url": "https://punchng.com/2027-ebonyi-opposition-parties-to-pick-consensus-gov-candidate/?utm_source=rss.punchng.com&utm_medium=web",
-      "source": "Punch",
-      "published": "2026-12-27T21:01:16+00:00",
-      "summary": "Ebonyi opposition coalition says it will adopt a consensus governorship candidate for 2027 to challenge the APC, as parties allege intimidation.\n\nRead More: https://punchng.com/2027-ebonyi-opposition-parties-to-pick-consensus-gov-candidate/",
-      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
+      "title": "Whistleblower Seeks Criminal Charges Against Peter Obi, Fidelity Bank Over Alleged N17.5bn Withdrawals",
+      "url": "https://saharareporters.com/2026/12/27/whistleblower-seeks-criminal-charges-against-peter-obi-fidelity-bank-over-alleged-n175bn",
+      "source": "Sahara Reporters",
+      "published": "2026-12-27T21:02:14+00:00",
+      "summary": "Whistleblower Seeks Criminal Charges Against Peter Obi, Fidelity Bank Over Alleged N17.5bn Withdrawals\n\n\n\n                    He further alleged that Obi had acknowledged knowing about and approving the withdrawals, claiming the former governor was aware of their purpose.",
+      "image": "https://saharareporters.com/sites/default/files/styles/small_square/public/2026-12/SR%20FILE_17.png?h=d1cb525d&amp;itok=-DYOYI2q"
     },
     {
       "title": "Two Dead, Four Injured In Engine Oil Drum Explosion In Kano",
@@ -136,510 +640,6 @@
       "source": "New Telegraph",
       "published": "2026-12-27T20:56:35+00:00",
       "summary": "Ogun State Governor, Prince Dapo Abiodun, has urged residents of the state, particularly youths, to shun political violence and embrace peace, unity and tolerance as the 2027 general elections approach. The governor cautioned politicians against using young people as instruments of violence, urging ",
-      "image": ""
-    },
-    {
-      "title": "High airfares reflect airline costs, not failed economic policy – Budget Office DG",
-      "url": "https://www.premiumtimesng.com/business/business-news/935178-high-airfares-reflect-airline-costs-not-failed-economic-policy-budget-office-dg.html",
-      "source": "Premium Times",
-      "published": "2026-12-27T20:55:39+00:00",
-      "summary": "According to Tanimu Yakubu, foreign exchange exposure, fuel prices and other operating costs influence airline fares.\nThe post High airfares reflect airline costs, not failed economic policy – Budget Office DG appeared first on Premium Times Nigeria.",
-      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2024/09/images-4.jpeg?fit=651%2C471&amp;ssl=1"
-    },
-    {
-      "title": "DYING FOR RICE: 54 Nigerians Crushed In Christmas Palliative Stampedes As Organisers Walk Free",
-      "url": "https://newtelegraphng.com/dying-for-rice-54-nigerians-crushed-in-christmas-palliative-stampedes-as-organisers-walk-free/",
-      "source": "New Telegraph",
-      "published": "2026-12-27T20:54:23+00:00",
-      "summary": "Christmas turned to mourning across Nigeria in December 2026 as no fewer than 54 people reportedly died in palliative stampedes in four states, with scores injured, in a grim reminder that poverty, deprivation and loss of hope have made a bag of rice worth risking life for, yet sadly no arrests have",
-      "image": ""
-    },
-    {
-      "title": "‘NDC guber candidate deserves evaluation, not imprisonment’ – Mbah",
-      "url": "https://www.vanguardngr.com/2026/12/ndc-guber-candidate-deserves-evaluation-not-imprisonment-mbah/",
-      "source": "Vanguard",
-      "published": "2026-12-27T20:50:01+00:00",
-      "summary": "Governor of Enugu State, Dr. Peter Mbah, has ruled out any lawsuit against the governorship candidate of the Nigeria Democratic Congress, NDC, in the state, Chinyeaka Ohaa, for his recent widely circulated outbursts against his person, which many consider to be criminally defamatory, saying the oppo",
-      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/07/Mbah.png"
-    },
-    {
-      "title": "Ajadi attends Lalupon Day, donates ₦10m, pledges better representation at The Senate",
-      "url": "https://thesun.ng/ajadi-attends-lalupon-day-donates-%e2%82%a610m-pledges-better-representation-at-the-senate/",
-      "source": "The Sun",
-      "published": "2026-12-27T20:48:49+00:00",
-      "summary": "Ambassador Olufemi Ajadi Oguntoyinbo, the Allied Peoples Movement (APM) senatorial candidate for Oyo Central, graced Lalupon Day, donated ₦10 million to its development initiative and pledged better representation for the district at the Senate when elected.\nThe post Ajadi attends Lalupon Day, donat",
-      "image": ""
-    },
-    {
-      "title": "Stampedes: CAN faults publicity-driven charity giveaways, seeks safer methods",
-      "url": "https://pmnewsnigeria.com/2026/12/27/stampedes-can-faults-publicity-driven-charity-giveaways-seeks-safer-methods/",
-      "source": "PM News",
-      "published": "2026-12-27T20:47:32+00:00",
-      "summary": "It cited the abduction of Inasime Agala, who was reportedly kidnapped while travelling to reunite with her family for the festivities, as an example of the dangers confronting travellers.",
-      "image": ""
-    },
-    {
-      "title": "Sule frees 15 inmates to mark 67th birthday",
-      "url": "https://businessday.ng/news-2/article/sule-frees-15-inmates-to-mark-67th-birthday/",
-      "source": "BusinessDay",
-      "published": "2026-12-27T20:47:29+00:00",
-      "summary": "Abdullahi Sule, the governor of Nasarawa State, has granted pardon to 15 inmates at the Medium Security Custodial Centre, Lafia,\nread more Sule frees 15 inmates to mark 67th birthday",
-      "image": "https://cdn.businessday.ng/wp-content/uploads/2026/07/Governor-Abdullahi-Sule-1-large.png"
-    },
-    {
-      "title": "Pastor Bolaji Scandal: Obinna’s Friends Reportedly Release More Videos, Demand His Freedom",
-      "url": "https://pmnewsnigeria.com/2026/12/27/pastor-bolaji-scandal-obinnas-friends-reportedly-release-more-videos-demand-his-freedom/",
-      "source": "PM News",
-      "published": "2026-12-27T20:40:15+00:00",
-      "summary": "However, the authenticity and provenance of the newly circulating videos, as well as the identity of the person threatening to release more footage, could not be independently established at the time of filing this report.",
-      "image": ""
-    },
-    {
-      "title": "Mbah: NDC Guber Candidate Deserves Psychiatric Evaluation, Not Imprisonment",
-      "url": "https://newtelegraphng.com/mbah-ndc-guber-candidate-deserves-psychiatric-evaluation-not-imprisonment/",
-      "source": "New Telegraph",
-      "published": "2026-12-27T20:39:06+00:00",
-      "summary": "Governor of Enugu State, Dr. Peter Mbah, has ruled out any lawsuit against the governorship candidate of the Nigeria Democratic Congress, NDC, in the state, Chinyeaka Ohaa, for his recent widely circulated outbursts against his person, which many consider to be criminally defamatory, saying the oppo",
-      "image": ""
-    },
-    {
-      "title": "Insecurity: NDC-NCC Accuses Tinubu Of Complicity, Demands Answers Or Resignation",
-      "url": "https://newtelegraphng.com/insecurity-ndc-ncc-accuses-tinubu-of-complicity-demands-answers-or-resignation/",
-      "source": "New Telegraph",
-      "published": "2026-12-27T20:38:04+00:00",
-      "summary": "The National Campaign Council (NCC) of the Nigeria Democratic Congress (NDC) has accused President Bola Tinubu&#8217;s administration of complicity in the worsening insecurity across the country, demanding that the President address allegations of high-level involvement in the crisis or resign from ",
-      "image": ""
-    },
-    {
-      "title": "Transfer: Russian  clubs line up move for Adams",
-      "url": "https://dailypost.ng/2026/12/27/transfer-russian-clubs-line-up-move-for-adams/",
-      "source": "Daily Post",
-      "published": "2026-12-27T20:36:40+00:00",
-      "summary": "CSKA Moscow and Dynamo Moscow have reportedly expressed interest in signing Venezia striker Akor Adams ahead of the January transfer window. The Nigeria international only joined Venezia from Spanish side Sevilla last summer but has already made an impression, recording four goals and one assist in ",
-      "image": "https://dailypost.ng/wp-content/uploads/2026/03/akor-adams.jpg"
-    },
-    {
-      "title": "Protesters petition DSS, police over alleged storming of Kano court",
-      "url": "https://businessday.ng/news-2/article/protesters-petition-dss-police-over-alleged-storming-of-kano-court/",
-      "source": "BusinessDay",
-      "published": "2026-12-27T20:35:41+00:00",
-      "summary": "Protesters have called on security agencies in Kano State to investigate and prosecute those allegedly involved in the disruption of\nread more Protesters petition DSS, police over alleged storming of Kano court",
-      "image": "https://cdn.businessday.ng/2019/04/DSS.jpg"
-    },
-    {
-      "title": "FG donates N30m to families of Bauchi stampede victims",
-      "url": "https://tribuneonlineng.com/fg-donates-n30m-to-families-of-bauchi-stampede-victims/",
-      "source": "Tribune",
-      "published": "2026-12-27T20:34:46+00:00",
-      "summary": "The Federal Government has donated N30m to support families of victims of the stampede during the Christmas homage at the Bauchi State Government House, which claimed the lives of 21 women and children, while more than 80 others sustained various degrees of injury. The Federal Government also sympat",
-      "image": "https://tribuneonlineng.com/wp-content/uploads/2026/12/FG-Donates-N30-to-families-of-Bauchi-stampade-victims-commisserate-with-them.jpg"
-    },
-    {
-      "title": "If you have power, curse Boko Haram - Dr Abel Damina to Pastor David Ibiyeomie",
-      "url": "https://dailypost.ng/2026/12/27/if-you-have-power-curse-boko-haram-dr-abel-damina-to-pastor-david-ibiyeomie/",
-      "source": "Daily Post",
-      "published": "2026-12-27T20:33:23+00:00",
-      "summary": "Cleric Dr Abel Damina has reacted to the controversy involving Pastor David Ibiyeomie and UK-based commentator Solomon Buchi over criticism of tithing teachings. The controversy started after Buchi criticized pastors who allegedly use fear and threats of divine punishment to compel Christians to pay",
-      "image": "https://dailypost.ng/cms-api/media/file/Dr%20Abel%20Damina%20to%20Pastor%20David%20Ibiyeomie-1.webp"
-    },
-    {
-      "title": "Abuja residents groan under rising house rents",
-      "url": "https://www.premiumtimesng.com/news/more-news/935175-abuja-residents-groan-under-rising-house-rents.html",
-      "source": "Premium Times",
-      "published": "2026-12-27T20:30:36+00:00",
-      "summary": "The astronomical increase has left many tenants struggling to cope with the financial pressure.\nThe post Abuja residents groan under rising house rents appeared first on Premium Times Nigeria.",
-      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2025/05/The_City_Gate_of_Abuja.jpg?fit=1024%2C675&amp;ssl=1"
-    },
-    {
-      "title": "Stampede: ‘No large giveaway should take place without informing Police’ – IGP",
-      "url": "https://www.vanguardngr.com/2026/12/stampede-no-large-giveaway-should-take-place-without-informing-police-igp/",
-      "source": "Vanguard",
-      "published": "2026-12-27T20:29:44+00:00",
-      "summary": "The Inspector-General of Police (IGP), Tunji Disu, has directed organisers of large giveaway events across the country to notify the police ahead of the gatherings to ensure crowd safety and prevent stampedes.\nThe post Stampede: &#8216;No large giveaway should take place without informing Police&#82",
-      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/11/IGP-Disu.jpg"
-    },
-    {
-      "title": "APC Accuses Peter Obi of Dodging Questions Over Asset Declaration",
-      "url": "https://nairametrics.com/2026/12/27/apc-accuses-peter-obi-of-dodging-questions-over-asset-declaration/",
-      "source": "Nairametrics",
-      "published": "2026-12-27T20:29:24+00:00",
-      "summary": "The All Progressives Congress (APC) Presidential Campaign Council has accused the presidential candidate of the Nigeria Democratic Congress (NDC), Peter Obi, of attempting to divert public attention from questions surrounding his asset declarations\nThe post APC Accuses Peter Obi of Dodging Questions",
-      "image": ""
-    },
-    {
-      "title": "Turkey: Why Osimhen travelled to Germany",
-      "url": "https://dailypost.ng/2026/12/27/turkey-why-osimhen-travelled-to-germany/",
-      "source": "Daily Post",
-      "published": "2026-12-27T20:27:04+00:00",
-      "summary": "Galatasaray reporter Ali Naci Küçük has disclosed that Super Eagles striker Victor Osimhen travelled to Germany for a mental health break, where doctors gave a positive verdict on his surgery. Küçük, speaking on the Dici Futbol YouTube channel, said Osimhen showed the results of his surgery to a gen",
-      "image": "https://dailypost.ng/wp-content/uploads/2026/08/Osimhen-7.jpg"
-    },
-    {
-      "title": "High airfares not evidence of failed economic policy – FG",
-      "url": "https://punchng.com/high-airfares-not-evidence-of-failed-economic-policy-fg/?utm_source=rss.punchng.com&utm_medium=web",
-      "source": "Punch",
-      "published": "2026-12-27T20:24:20+00:00",
-      "summary": "The FG says high airfares are not proof of failed economic policy, citing operating costs, forex exposure and fuel prices, but admits affordability concern\n\nRead More: https://punchng.com/high-airfares-not-evidence-of-failed-economic-policy-fg/",
-      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
-    },
-    {
-      "title": "12 Killed in Ebonyi Stampede, Says Police",
-      "url": "https://www.tvcnews.tv/12-killed-in-ebonyi-stampede-says-police/",
-      "source": "TVC News",
-      "published": "2026-12-27T20:22:59+00:00",
-      "summary": "The Ebonyi State Police Command has confirmed that 12 people died in a stampede in Ezzangbo community, Ohaukwu Local Government Area of the state, on Saturday. The command also dismissed suggestions that the incident was connected to the distribution of Christmas gifts among residents. In a statemen",
-      "image": ""
-    },
-    {
-      "title": "2027: ‘How can you govern Nigeria?’ Atiku challenges Tinubu",
-      "url": "https://thesun.ng/2027-how-can-you-govern-nigeria-atiku-challenges-tinubu/",
-      "source": "The Sun",
-      "published": "2026-12-27T20:22:27+00:00",
-      "summary": "Former Vice President Atiku Abubakar has questioned President Bola Tinubu’s personal involvement in his re-election campaign, asking how he intends to manage the demands of governing Nigeria if campaigning is already proving exhausting.\nThe post 2027: ‘How can you govern Nigeria?’ Atiku challenges T",
-      "image": ""
-    },
-    {
-      "title": "APC accuses Obi of diverting attention from asset declaration controversy",
-      "url": "https://www.premiumtimesng.com/news/top-news/935173-apc-accuses-obi-of-diverting-attention-from-asset-declaration-controversy.html",
-      "source": "Premium Times",
-      "published": "2026-12-27T20:17:30+00:00",
-      "summary": "Describing the allegations against Mr Obi as an integrity issue, the APC campaign council urged him to acknowledge any breach of the law on asset declaration by public officers and apologise to Nigerians\nThe post APC accuses Obi of diverting attention from asset declaration controversy appeared firs",
-      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg?fit=1378%2C774&amp;ssl=1"
-    },
-    {
-      "title": "Falana urges FG to ban palliative distribution gatherings",
-      "url": "https://dailypost.ng/2026/12/27/falana-urges-fg-to-ban-palliative-distribution-gatherings/",
-      "source": "Daily Post",
-      "published": "2026-12-27T20:16:02+00:00",
-      "summary": "Human rights lawyer, Femi Falana, SAN, has called on the Federal Government to ban public gatherings organised for the distribution of palliatives to prevent further loss of lives. Falana said the move had become necessary following the recent stampedes in Cross River and Bauchi states, which claime",
-      "image": "https://dailypost.ng/cms-api/media/file/Falana.jpg"
-    },
-    {
-      "title": "Manchester United out of relegation spot with Nottingham Forest win",
-      "url": "https://dailytrust.com/manchester-united-out-of-relegation-spot-with-nottingham-forest-win/",
-      "source": "Daily Trust",
-      "published": "2026-12-27T20:11:48+00:00",
-      "summary": "Manchester United defeated Nottingham Forest 2-0 to move out of English Premier League relegation spot on Sunday. The embattled Old Trafford side scored two early goals in the second half through Youri Tielemans and Marcus Rashford to claim the deserved win. Man United spent Christmas at the bottom ",
-      "image": ""
-    },
-    {
-      "title": "NDC Accuses Tinubu Govt Of Complicity In Insecurity, Demands Explanation, Resignation",
-      "url": "https://leadership.ng/ndc-accuses-tinubu-govt-of-complicity-in-insecurity-demands-explanation-resignation/",
-      "source": "Leadership",
-      "published": "2026-12-27T20:09:08+00:00",
-      "summary": "&#160; The Nigeria Democratic Congress (NDC) National Campaign Council has accused President Bola Tinubu&#8217;s administration of failing to address Nigeria&#8217;s worsening insecurity It demanded that the President should respond to the allegations of high-level complicity in the country&#8217;s ",
-      "image": ""
-    },
-    {
-      "title": "‘I felt at home instantly’: American actor Ricco Ross speaks on Nigeria visit",
-      "url": "https://thesun.ng/i-felt-at-home-instantly-american-actor-ricco-ross-speaks-on-nigeria-visit/",
-      "source": "The Sun",
-      "published": "2026-12-27T20:07:43+00:00",
-      "summary": "American actor Ricco Ross has spoken warmly about his first-hand experience in Nigeria, describing the country as a place where he immediately felt a sense of belonging.\nThe post ‘I felt at home instantly’: American actor Ricco Ross speaks on Nigeria visit appeared first on The Sun Nigeria.",
-      "image": ""
-    },
-    {
-      "title": "Joao Pedro returns with hattrick in easy Chelsea win",
-      "url": "https://dailytrust.com/joao-pedro-returns-with-hattrick-in-easy-chelsea-win/",
-      "source": "Daily Trust",
-      "published": "2026-12-27T20:05:30+00:00",
-      "summary": "Joao Pedro netted a hattrick to lead Chelsea to a 3-1 win over Coventry on Sunday. The Brazilian started his first match following a two-month injury layoff to hand Chelsea a first English Premier League in three games. Pedro opened the floodgates in the first half before adding two more in the seco",
-      "image": ""
-    },
-    {
-      "title": "Man Utd Beat Forest To Climb Out Of Premier League Relegation Zone",
-      "url": "https://www.channelstv.com/2026/12/27/man-utd-beat-forest-to-climb-out-of-premier-league-relegation-zone/",
-      "source": "Channels TV",
-      "published": "2026-12-27T20:05:06+00:00",
-      "summary": "United sat bottom of the table on Christmas Day for the first time since 1936.\nThe post Man Utd Beat Forest To Climb Out Of Premier League Relegation Zone appeared first on Channels Television.",
-      "image": "https://www.channelstv.com/wp-content/uploads/2026/12/Man-Utd-150x150.jpg"
-    },
-    {
-      "title": "Police, joint security forces rescue four abducted women in Kogi",
-      "url": "https://businessday.ng/news-2/article/police-joint-security-forces-rescue-four-abducted-women-in-kogi/",
-      "source": "BusinessDay",
-      "published": "2026-12-27T20:03:45+00:00",
-      "summary": "The Kogi State Police Command says it has recorded a significant breakthrough in its ongoing efforts to combat kidnapping with\nread more Police, joint security forces rescue four abducted women in Kogi",
-      "image": "https://cdn.businessday.ng/wp-content/uploads/2026/07/State-Police-Political-theatrics-or-national-necessity-large.png"
-    },
-    {
-      "title": "Benue community counts losses as Benue night attack claims four lives",
-      "url": "https://businessday.ng/news-2/article/benue-community-counts-losses-as-benue-night-attack-claims-four-lives/",
-      "source": "BusinessDay",
-      "published": "2026-12-27T20:00:35+00:00",
-      "summary": "The Benue State Police Command has confirmed an attack on Ipom Village, Ugboju District of Otukpo Local Government Area of\nread more Benue community counts losses as Benue night attack claims four lives",
-      "image": "https://cdn.businessday.ng/wp-content/uploads/2025/02/Gunmen-used-to-illustrate-the-story-1024x576.jpg"
-    },
-    {
-      "title": "Man Utd escape relegation zone as Rashford ends two-year drought",
-      "url": "https://pmnewsnigeria.com/2026/12/27/man-utd-escape-relegation-zone-as-rashford-ends-two-year-drought/",
-      "source": "PM News",
-      "published": "2026-12-27T20:00:08+00:00",
-      "summary": "His return to the scoresheet could prove important as United attempt to turn around a difficult campaign.",
-      "image": ""
-    },
-    {
-      "title": "House of Assembly passes N1 2trn 2027 Abia Appropriation Bill",
-      "url": "https://businessday.ng/news-2/article/house-of-assembly-passes-n1-2trn-2027-abia-appropriation-bill/",
-      "source": "BusinessDay",
-      "published": "2026-12-27T19:57:10+00:00",
-      "summary": "&#8230;Warns 13 MDAs not to operate passed budget over failed appearance  The Abia State House of Assembly at has passed\nread more House of Assembly passes N1 2trn 2027 Abia Appropriation Bill",
-      "image": "https://cdn.businessday.ng/2022/02/Abia-Assembly-1.png"
-    },
-    {
-      "title": "Insecurity: NDC alleges government complicity, asks Tinubu to quit",
-      "url": "https://thesun.ng/insecurity-ndc-alleges-government-complicity-asks-tinubu-to-quit/",
-      "source": "The Sun",
-      "published": "2026-12-27T19:55:49+00:00",
-      "summary": "The Nigeria Democratic Congress National Campaign Council (NDC-NCC) has accused the Federal Government of alleged complicity in the worsening insecurity across the country, while challenging President Bola Tinubu to address allegations of official collusion with criminal networks or vacate office.\nT",
-      "image": ""
-    },
-    {
-      "title": "2027: Election will hold peacefully without Atiku on ballot – PDP",
-      "url": "https://www.premiumtimesng.com/news/more-news/935170-2027-election-will-hold-peacefully-without-atiku-on-ballot-pdp.html",
-      "source": "Premium Times",
-      "published": "2026-12-27T19:55:01+00:00",
-      "summary": "The PDP maintained that ADC cannot threaten the smooth conduct of the 2027 elections after failing to carry out proper due diligence before commencing the process of registering candidates for the elections\nThe post 2027: Election will hold peacefully without Atiku on ballot – PDP appeared first on ",
-      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/09/770847082_1781868006628269_3522904946522460499_n-e1790285376528.jpg?fit=2048%2C1280&amp;ssl=1"
-    },
-    {
-      "title": "EPL: Man Utd beat Forest 2-0 to climb out of relegation zone",
-      "url": "https://punchng.com/epl-man-utd-beat-forest-2-0-to-climb-out-of-relegation-zone/?utm_source=rss.punchng.com&utm_medium=web",
-      "source": "Punch",
-      "published": "2026-12-27T19:54:32+00:00",
-      "summary": "Man Utd beat Forest 2-0 as Youri Tielemans and Marcus Rashford struck after half-time, lifting Pochettino&#8217;s side out of the Premier League bottom three.\n\nRead More: https://punchng.com/epl-man-utd-beat-forest-2-0-to-climb-out-of-relegation-zone/",
-      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
-    },
-    {
-      "title": "Fintiri’s Legislative Agenda: Security, Peacebuilding and Community Stability",
-      "url": "https://dailytrust.com/fintiris-legislative-agenda-security-peacebuilding-and-community-stability/",
-      "source": "Daily Trust",
-      "published": "2026-12-27T19:52:59+00:00",
-      "summary": "When elected Senator representing Adamawa North Senatorial District, Insha Allah, Rt. Hon. Ahmadu Umaru Fintiri will work to ensure that the foundations, strategies, policies and institutional frameworks he established as Governor in addressing insecurity, particularly in insurgency-affected communi",
-      "image": ""
-    },
-    {
-      "title": "The Fintiri Phenomenon!",
-      "url": "https://dailytrust.com/the-fintiri-phenomenon/",
-      "source": "Daily Trust",
-      "published": "2026-12-27T19:50:51+00:00",
-      "summary": "Bold in his political approach, strategic in his calculations, yet humble in accepting the dictates of destiny, Ahmadu Umaru Fintiri’s political journey is a remarkable story of resilience, perseverance, experience and progressive leadership. In 2003, he lost his bid for a seat in the Adamawa State ",
-      "image": ""
-    },
-    {
-      "title": "2027 Politics Watch: INEC records contradict Yobe reports, Obi’s asset declaration under scrutiny",
-      "url": "https://www.premiumtimesng.com/news/headlines/935168-2027-politics-watch-inec-records-contradict-yobe-reports-obis-asset-declaration-under-scrutiny.html",
-      "source": "Premium Times",
-      "published": "2026-12-27T19:49:19+00:00",
-      "summary": "PREMIUM TIMES’ investigation found that Peter Obi omitted an Abuja property from his 2010 asset declaration, while INEC records raise questions about reported withdrawals by 10 Yobe senatorial candidates. The roundup also examines disputes over Atiku Abubakar’s candidacy, campaign vote targets and r",
-      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-41-1.jpg?fit=1920%2C1080&amp;ssl=1"
-    },
-    {
-      "title": "Bauchi stampede: I feel guilty, gov apologises to victims’ families",
-      "url": "https://punchng.com/bauchi-stampede-i-feel-guilty-gov-apologises-to-victims-families/?utm_source=rss.punchng.com&utm_medium=web",
-      "source": "Punch",
-      "published": "2026-12-27T19:48:19+00:00",
-      "summary": "Bauchi Governor Bala Mohammed says he feels guilty and apologises to families of the 21 people killed in the Government House Christmas stampede.\n\nRead More: https://punchng.com/bauchi-stampede-i-feel-guilty-gov-apologises-to-victims-families/",
-      "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png"
-    },
-    {
-      "title": "Adamawa Govt Begins Free Rice Distribution to Cushion Rising Food Costs",
-      "url": "https://dailytrust.com/adamawa-govt-begins-free-rice-distribution-to-cushion-rising-food-costs/",
-      "source": "Daily Trust",
-      "published": "2026-12-27T19:48:15+00:00",
-      "summary": "The Adamawa State Government has flagged off the first phase of its free rice distribution exercise, with 27,120 bags of rice earmarked for distribution across the 226 wards of the state’s 21 Local Government Areas to cushion the effects of rising food costs. The initiative forms part of the governm",
-      "image": ""
-    },
-    {
-      "title": "Government Functionaries Pay Christmas Homage to Fintiri in Gulak",
-      "url": "https://dailytrust.com/government-functionaries-pay-christmas-homage-to-fintiri-in-gulak/",
-      "source": "Daily Trust",
-      "published": "2026-12-27T19:46:45+00:00",
-      "summary": "Adamawa State Deputy Governor, Professor Kaletapwa George Farauta, alongside senior government officials, political stakeholders and other prominent personalities, on Saturday, December 26, 2026, paid Christmas homage to Governor Ahmadu Umaru Fintiri at his residence in Gulak, Madagali Local Governm",
-      "image": ""
-    },
-    {
-      "title": "Photos: ‘Nigeria’s future needs experience’ – says Atiku after meeting Babangida",
-      "url": "https://www.vanguardngr.com/2026/12/photos-nigerias-future-needs-experience-says-atiku-after-meeting-babangida/",
-      "source": "Vanguard",
-      "published": "2026-12-27T19:44:44+00:00",
-      "summary": "Former Vice-President Atiku Abubakar has visited former military Head of State, Ibrahim Babangida, in Minna, Niger State, as part of consultations ahead of the 2027 presidential election.\nThe post Photos: ‘Nigeria’s future needs experience’ – says Atiku after meeting Babangida appeared first on Vang",
-      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/12/atiku-ibb-1024x1024.jpg"
-    },
-    {
-      "title": "Pastor Bolaji’s apology video disappears from Harvesters YouTube channel",
-      "url": "https://pmnewsnigeria.com/2026/12/27/pastor-bolajis-apology-video-disappears-from-harvesters-youtube-channel/",
-      "source": "PM News",
-      "published": "2026-12-27T19:43:55+00:00",
-      "summary": "\"To our pastors, to every member of Harvesters, Next Level Prayers, I'm deeply sorry for the distress that this has caused you. I can imagine the phone calls; I can imagine the pressure you've come under,\" he said.",
-      "image": ""
-    },
-    {
-      "title": "CPPE projects 5.5% GDP growth for Nigeria in 2027, warns of election risks",
-      "url": "https://www.premiumtimesng.com/business/business-news/935166-cppe-projects-5-5-gdp-growth-for-nigeria-in-2027-warns-of-election-risks.html",
-      "source": "Premium Times",
-      "published": "2026-12-27T19:38:31+00:00",
-      "summary": "However, high living costs, expensive credit and weak purchasing power continue to weigh on households and businesses, despite improved government revenues and macroeconomic stability\nThe post CPPE projects 5.5% GDP growth for Nigeria in 2027, warns of election risks appeared first on Premium Times ",
-      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2025/12/468939862_570688608903404_8583644854384931658_n.jpg?fit=960%2C766&amp;ssl=1"
-    },
-    {
-      "title": "Rebuilding Abia began with clearing inherited problems — Otti",
-      "url": "https://www.premiumtimesng.com/regional/ssouth-east/935162-rebuilding-abia-began-with-clearing-inherited-problems-otti.html",
-      "source": "Premium Times",
-      "published": "2026-12-27T19:31:40+00:00",
-      "summary": "The governor emphasised that many years of neglect required substantial efforts before meaningful development projects could commence\nThe post Rebuilding Abia began with clearing inherited problems — Otti appeared first on Premium Times Nigeria.",
-      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/08/IMG_0226.jpeg?fit=1080%2C719&amp;ssl=1"
-    },
-    {
-      "title": "CAF Hails Sone Aluko As First African Manager To Lead Premier League Side",
-      "url": "https://leadership.ng/caf-hails-sone-aluko-as-first-african-manager-to-lead-premier-league-side/",
-      "source": "Leadership",
-      "published": "2026-12-27T19:29:30+00:00",
-      "summary": "The Confederation of African Football (CAF) has hailed Nigerian coach Sone Aluko after he became the first African manager to take charge of a match in the English Premier League. CAF celebrated the historic achievement following Aluko&#8217;s debut as Ipswich Town caretaker manager, which ended in ",
-      "image": ""
-    },
-    {
-      "title": "Falana Warns Against Replicating Abuses in State Police",
-      "url": "https://www.tvcnews.tv/falana-warns-against-replicating-abuses-in-state-police/",
-      "source": "TVC News",
-      "published": "2026-12-27T19:27:01+00:00",
-      "summary": "Human rights lawyer, Femi Falana, SAN, has cautioned against establishing state police without adequate reforms, warning that the proposed system must not reproduce the alleged abuses associated with the Nigeria Police Force. Falana spoke with journalists on the sidelines of the 90th birthday celebr",
-      "image": ""
-    },
-    {
-      "title": "Christmas: Omo-Agege urges end to violence, demands government accountability",
-      "url": "https://www.premiumtimesng.com/regional/south-south-regional/935159-christmas-omo-agege-urges-end-to-violence-demands-government-accountability.html",
-      "source": "Premium Times",
-      "published": "2026-12-27T19:26:33+00:00",
-      "summary": "He expressed concern over persistent insecurity and the suffering of families affected by violence.\nThe post Christmas: Omo-Agege urges end to violence, demands government accountability appeared first on Premium Times Nigeria.",
-      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/11/910232473_4427003454230462_8787500957308829248_n-e1795493218682.jpg?fit=1280%2C800&amp;ssl=1"
-    },
-    {
-      "title": "Nigerian Politics in 2026: The Politics of Power",
-      "url": "https://www.channelstv.com/2026/12/27/nigerian-politics-in-2026-the-politics-of-power/",
-      "source": "Channels TV",
-      "published": "2026-12-27T19:25:53+00:00",
-      "summary": "How defections, opposition realignments, electoral reforms and declining public confidence shaped Nigeria’s road to 2027.\nA Channels Television Special Report &#124; Part One.\nThe post Nigerian Politics in 2026: The Politics of Power appeared first on Channels Television.",
-      "image": "https://www.channelstv.com/wp-content/uploads/2026/12/Tinubu-APC-governors-2-150x150.jpg"
-    },
-    {
-      "title": "2027: Atiku In Kwara, Reiterates Resolve To Return Fuel Subsidy",
-      "url": "https://newtelegraphng.com/2027-atiku-in-kwara-reiterates-resolve-to-return-fuel-subsidy/",
-      "source": "New Telegraph",
-      "published": "2026-12-27T19:24:16+00:00",
-      "summary": "Presidential candidate of the African Democratic Congress (ADC), Alhaji Atiku Abubakar, on Sunday took his campaign train to Ilorin, Kwara State capital. Alhaji Abubakar, former Nigerian Vice President, who arrived at the metropolitan venue of the event around 6pm, restated his resolve to return sub",
-      "image": ""
-    },
-    {
-      "title": "2027: ADC Warns Tinubu Against Alleged Moves To Block Atiku, Other Candidates",
-      "url": "https://www.channelstv.com/2026/12/27/2027-adc-warns-tinubu-against-alleged-moves-to-block-atiku-other-candidates/",
-      "source": "Channels TV",
-      "published": "2026-12-27T19:23:34+00:00",
-      "summary": "The ADC said it had received what it described as credible intelligence that Tinubu had been advised that \"heavens will not fall\" if his administration moved against the opposition party's candidates.\nThe post 2027: ADC Warns Tinubu Against Alleged Moves To Block Atiku, Other Candidates appeared fir",
-      "image": ""
-    },
-    {
-      "title": "HEDA demands prosecution over deadly Lagos, Bauchi, Cross River stampedes",
-      "url": "https://www.premiumtimesng.com/regional/ssouth-west/935151-heda-demands-prosecution-over-deadly-lagos-bauchi-cross-river-stampedes.html",
-      "source": "Premium Times",
-      "published": "2026-12-27T19:21:53+00:00",
-      "summary": "HEDA said the deaths should serve as a warning to authorities that Nigerians must be able to receive food assistance without putting their lives in danger.\nThe post HEDA demands prosecution over deadly Lagos, Bauchi, Cross River stampedes appeared first on Premium Times Nigeria.",
-      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/1d27a598-87c8-48b6-8951-7557435de1c0.jpg?fit=1200%2C675&amp;ssl=1"
-    },
-    {
-      "title": "Tinubu to present 2027 budget to National Assembly, Tuesday",
-      "url": "https://tribuneonlineng.com/tinubu-to-present-2027-budget-to-national-assembly-tuesday/",
-      "source": "Tribune",
-      "published": "2026-12-27T19:20:36+00:00",
-      "summary": "Barring any last-minute changes, President Bola Tinubu will present the 2027 Appropriation Bill to a joint session of the National Assembly on Tuesday, December 29, 2026. The presentation is scheduled for 1pm at the Chamber of the House of Representatives, according to a notice issued to members by ",
-      "image": "https://tribuneonlineng.com/wp-content/uploads/2026/10/Tinubu-2.jpeg"
-    },
-    {
-      "title": "Open Letter (V) to His Excellency, President Bola Ahmed Tinubu, GCFR: Nigeria’s refineries and the lessons we must not forget, By Dan D. Kunle",
-      "url": "https://www.premiumtimesng.com/opinion/935154-open-letter-v-to-his-excellency-president-bola-ahmed-tinubu-gcfr-nigerias-refineries-and-the-lessons-we-must-not-forget-by-dan-d-kunle.html",
-      "source": "Premium Times",
-      "published": "2026-12-27T19:19:36+00:00",
-      "summary": "Ajaokuta, with its substantial Soviet technical participation, remains perhaps the most painful illustration of our unfulfilled industrial ambitions.\nThe post Open Letter (V) to His Excellency, President Bola Ahmed Tinubu, GCFR: Nigeria&#8217;s refineries and the lessons we must not forget, By Dan D",
-      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/08/Dan-Kunle.png?fit=564%2C640&amp;ssl=1"
-    },
-    {
-      "title": "Man who lies about everything cannot be trusted to lead Nigeria - APC tackles Obi",
-      "url": "https://dailypost.ng/2026/12/27/man-who-lies-about-everything-cannot-be-trusted-to-lead-nigeria-apc-tackles-obi/",
-      "source": "Daily Post",
-      "published": "2026-12-27T19:17:05+00:00",
-      "summary": "The All Progressives Congress Presidential Campaign Council, APC-PCC, has questioned the credibility of Peter Obi, presidential candidate of the Nigeria Democratic Congress, NDC, saying he cannot be trusted to lead Nigeria. The council accused the former Anambra State governor of failing to provide ",
-      "image": "https://dailypost.ng/wp-content/uploads/2026/05/APC-2.jpg"
-    },
-    {
-      "title": "Trump says he will seek ban of US cash transfers to 1 African country",
-      "url": "https://www.vanguardngr.com/2026/12/trump-says-he-will-seek-ban-of-us-cash-transfers-to-1-african-country/",
-      "source": "Vanguard",
-      "published": "2026-12-27T19:14:26+00:00",
-      "summary": "US President Donald Trump said Sunday that he will seek to ban remittances from the United States to Somalia, in his latest move targeting the country's immigrant community.\nThe post Trump says he will seek ban of US cash transfers to 1 African country appeared first on Vanguard News.",
-      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/11/AFP__20261116__D7M39JQ__v2__HighRes__UsPoliticsTrump-1024x683.jpg"
-    },
-    {
-      "title": "‘It feels like home’ – American Actor Ricco Ross describes experience in Nigeria",
-      "url": "https://www.vanguardngr.com/2026/12/it-feels-like-home-american-actor-ricco-ross-describes-experience-in-nigeria/",
-      "source": "Vanguard",
-      "published": "2026-12-27T19:12:01+00:00",
-      "summary": "American actor Ricco Ross, known for his role in the Netflix series Beauty in Black, has expressed excitement about his visit to Nigeria, saying he felt at home almost immediately after arriving in the country.\nThe post &#8216;It feels like home&#8217; – American Actor Ricco Ross describes experienc",
-      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/12/rico-ross.png"
-    },
-    {
-      "title": "Cholera outbreak hits three Nasarawa communities, kills seven",
-      "url": "https://pmnewsnigeria.com/2026/12/27/cholera-outbreak-hits-three-nasarawa-communities-kills-seven/",
-      "source": "PM News",
-      "published": "2026-12-27T19:08:57+00:00",
-      "summary": "The director said both adults and children were among those affected, adding that many patients had been treated and discharged from health facilities.",
-      "image": ""
-    },
-    {
-      "title": "Obinna’s lawyer accuses police of rights violation, demands release",
-      "url": "https://pmnewsnigeria.com/2026/12/27/obinnas-lawyer-accuses-police-of-rights-violation-demands-release/",
-      "source": "PM News",
-      "published": "2026-12-27T19:07:46+00:00",
-      "summary": "\"This amounts to breach of our client's fundamental rights guaranteed under the Constitution.\"",
-      "image": ""
-    },
-    {
-      "title": "Atiku to Tinubu: If campaign is exhausting, how can you govern Nigeria?",
-      "url": "https://www.vanguardngr.com/2026/12/atiku-to-tinubu-if-campaign-is-exhausting-how-can-you-govern-nigeria/",
-      "source": "Vanguard",
-      "published": "2026-12-27T19:06:19+00:00",
-      "summary": "Former Vice President and presidential candidate of the African Democratic Congress (ADC), Atiku Abubakar, has questioned President Bola Tinubu's capacity to govern Nigeria, asking how he could handle the demands of the presidency if campaigning appeared overwhelming.\nThe post Atiku to Tinubu: If ca",
-      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2024/03/image-250.png"
-    },
-    {
-      "title": "2027 Election: Atiku storms Ilorin, insists he’ll return subsidy on power, petrol",
-      "url": "https://www.vanguardngr.com/2026/12/2027-election-atiku-storms-ilorin-insists-hell-return-subsidy-on-power-petrol/",
-      "source": "Vanguard",
-      "published": "2026-12-27T19:04:39+00:00",
-      "summary": "Presidential candidate of the African Democratic Congress (ADC) Alhaji Atiku Abubakar took his campaign train to Ilorin, Kwara state capital,on Sunday restating his resolve to return subsidy on both power and petrol.\nThe post 2027 Election: Atiku storms Ilorin, insists he&#8217;ll return subsidy on ",
-      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/12/Atiku-1024x640.webp"
-    },
-    {
-      "title": "EPL table: Man Utd out of relegation zone with 2-0 win over Nottingham Forest",
-      "url": "https://dailypost.ng/2026/12/27/epl-table-man-utd-out-of-relegation-zone-with-2-0-win-over-nottingham-forest/",
-      "source": "Daily Post",
-      "published": "2026-12-27T19:04:23+00:00",
-      "summary": "Manchester United have climbed out of the relegation zone, thanks to a 2-0 win over Nottingham Forest on Sunday evening. The Red Devils spent Christmas Day rock bottom of the Premier League for the first time in 90 years. But Mauricio Pochettino's men produced a solid performance against Forest to c",
-      "image": "https://dailypost.ng/wp-content/uploads/2020/07/manchester-united-c-flag.jpg"
-    },
-    {
-      "title": "Police order nationwide crowd-safety measures after deadly stampedes in three states",
-      "url": "https://www.icirnigeria.org/police-order-nationwide-crowd-safety-measures-after-deadly-stampedes-in-three-states/",
-      "source": "ICIR Nigeria",
-      "published": "2026-12-27T19:04:04+00:00",
-      "summary": "THE Inspector-General of Police (IGP), Olatunji Disu, has directed commissioners of police across Nigeria to enforce strict crowd-safety measures at public gatherings following deadly stampedes in Cross River, Bauchi and Ebonyi states. In a nationwide broadcast on Sunday, December 27, Disu expressed",
-      "image": ""
-    },
-    {
-      "title": "Manchester United Beat Nottingham Forest 2-0 as Rashford Ends Goal Drought",
-      "url": "https://www.tvcnews.tv/manchester-united-beat-nottingham-forest-2-0-as-rashford-ends-goal-drought/",
-      "source": "TVC News",
-      "published": "2026-12-27T19:00:53+00:00",
-      "summary": "Manchester United secured a crucial 2-0 victory over Nottingham Forest at Old Trafford on Sunday, December 27, to move out of the Premier League relegation zone and hand manager Mauricio Pochettino a much-needed boost. Youri Tielemans and Marcus Rashford scored two second-half goals in quick success",
       "image": ""
     }
   ],
@@ -693,35 +693,11 @@
       "image": ""
     },
     {
-      "title": "Somalia: Somaliland Cabinet Approves $463.4 Million Budget for 2027",
-      "url": "https://allafrica.com/stories/202612240509.html",
-      "source": "AllAfrica",
-      "published": "2026-12-24T13:39:57+00:00",
-      "summary": "[Horn Diplomat] Hargeisa -- Somaliland's cabinet unanimously approved a proposed national budget of 5.12 trillion Somaliland shillings (about $463.4 million) for 2027 on Wednesday, prioritising national security, social services, infrastructure development and economic stability, the presidency said",
-      "image": ""
-    },
-    {
-      "title": "Tanzania: TPA, DR Congo Traders Explore Ways to Streamline Cargo Handling At Dar Port",
-      "url": "https://allafrica.com/stories/202612240500.html",
-      "source": "AllAfrica",
-      "published": "2026-12-24T13:34:21+00:00",
-      "summary": "[Daily News] Dar es Salaam -- THE Tanzania Ports Authority (TPA) has met with traders from the Democratic Republic of Congo (DRC) to discuss ways of improving port services and enhancing the efficiency of handling cargo from the country passing through the Port of Dar es Salaam.",
-      "image": ""
-    },
-    {
       "title": "Uganda: Christmas Shopping Costs Rise As Food and Transport Prices Bite",
       "url": "https://allafrica.com/stories/202612240409.html",
       "source": "AllAfrica",
       "published": "2026-12-24T12:27:37+00:00",
       "summary": "[Nile Post] The cost of celebrating Christmas in Uganda has risen, with higher food prices, fuel costs and transport fares putting pressure on household budgets as families prepare for the festive season.",
-      "image": ""
-    },
-    {
-      "title": "West Africa: Ambassador Guangli Applauds Algeria's Leading Role in Sahel Security, Stability",
-      "url": "https://allafrica.com/stories/202612240387.html",
-      "source": "AllAfrica",
-      "published": "2026-12-24T12:18:53+00:00",
-      "summary": "[Algerie Presse Service] The Ambassador of the People's Republic of China to Algeria, Dong Guangli, on Wednesday praised Algeria's indispensable role in promoting security and stability in the Sahel, describing the release of the six Chinese hostages as \"an embodiment of the deep cooperation\" betwee",
       "image": ""
     },
     {
@@ -757,6 +733,22 @@
       "image": ""
     },
     {
+      "title": "Nigeria: Nigerian Court Upholds Annulment of Opposition Figure Atiku's Presidential Nomination",
+      "url": "https://allafrica.com/stories/202612240180.html",
+      "source": "AllAfrica",
+      "published": "2026-12-24T08:36:26+00:00",
+      "summary": "[RFI] Nigeria's Court of Appeal has upheld a ruling that annulled the nomination of former Vice President Atiku Abubakar as his party's presidential candidate, casting further doubt on his participation in the election less than a month away.",
+      "image": ""
+    },
+    {
+      "title": "South Africa: Lightning Leaves Six Dead in Limpopo",
+      "url": "https://allafrica.com/stories/202612240135.html",
+      "source": "AllAfrica",
+      "published": "2026-12-24T07:25:22+00:00",
+      "summary": "[SAnews.gov.za] Six people have died as a result of a lightning strike incident at Mopani District in Limpopo.",
+      "image": ""
+    },
+    {
       "title": "Africa: All of Africa Today - December 24, 2026",
       "url": "https://allafrica.com/stories/202612240134.html",
       "source": "AllAfrica",
@@ -778,6 +770,14 @@
       "source": "AllAfrica",
       "published": "2026-12-24T06:01:22+00:00",
       "summary": "[allAfrica]",
+      "image": ""
+    },
+    {
+      "title": "Uganda: Uganda, Egypt Break Ground On Local Foot and Mouth Disease Vaccine Factory",
+      "url": "https://allafrica.com/stories/202612240028.html",
+      "source": "AllAfrica",
+      "published": "2026-12-24T05:04:15+00:00",
+      "summary": "[Nile Post] Uganda and Egypt have taken a step towards establishing local production of Foot and Mouth Disease (FMD) vaccines, following the groundbreaking of a manufacturing facility expected to strengthen livestock disease control and reduce dependence on imports.",
       "image": ""
     },
     {
@@ -807,6 +807,134 @@
   ],
   "world_news": [
     {
+      "title": "Third Christmas stampede in Nigeria kills 12",
+      "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T01:29:16+00:00",
+      "summary": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
+      "image": ""
+    },
+    {
+      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+      "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T00:52:59+00:00",
+      "summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+      "image": ""
+    },
+    {
+      "title": "Serbia’s Saicic set to win presidential vote",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T00:37:14+00:00",
+      "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+      "image": ""
+    },
+    {
+      "title": "After France, who will shape the Sahel?",
+      "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T00:33:07+00:00",
+      "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+      "image": ""
+    },
+    {
+      "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
+      "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+      "source": "France 24",
+      "published": "2026-12-28T00:31:23+00:00",
+      "summary": "US lawmakers warned on Sunday against military action in Cuba as a US military buildup in the region fuelled concerns about a possible attack. President Donald Trump told Fox News that Washington had “a chance to free Cuba” and expressed concern over the country's growing arsenal of drones and missi",
+      "image": "https://s.france24.com/media/display/89dddefe-01e3-11f2-a886-216aed18483f/w:1024/p:16x9/capture-5ea6aba9.jpg"
+    },
+    {
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T00:17:14+00:00",
+      "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+      "image": ""
+    },
+    {
+      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T00:09:28+00:00",
+      "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US&#039;s relationship with China.",
+      "image": ""
+    },
+    {
+      "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T00:00:00+00:00",
+      "summary": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
+      "image": ""
+    },
+    {
+      "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+      "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+      "source": "France 24",
+      "published": "2026-12-27T23:43:00+00:00",
+      "summary": "Bangladesh’s ousted prime minister Sheikh Hasina pressed ahead with plans to return from exile in India on Monday, despite facing a death sentence and threats of immediate arrest. Authorities tightened security at the Benapole border crossing as her Awami League party urged supporters to gather, rai",
+      "image": "https://s.france24.com/media/display/2f799cec-01ec-11f2-b0a5-dda51d11c6f2/w:1024/p:16x9/f1cc57c4824541b104b1c60509fae4ab157566a1.jpg"
+    },
+    {
+      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T23:30:10+00:00",
+      "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
+      "image": ""
+    },
+    {
+      "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+      "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T23:11:19+00:00",
+      "summary": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
+      "image": ""
+    },
+    {
+      "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T23:03:37+00:00",
+      "summary": "Kai Havertz opener cancelled out by Axel Disasi&#039;s dramatic equaliser as Premier League leaders and holders frustrated.",
+      "image": ""
+    },
+    {
+      "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+      "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+      "source": "France 24",
+      "published": "2026-12-27T22:38:00+00:00",
+      "summary": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing condemnation from Beijing,",
+      "image": "https://s.france24.com/media/display/c8015418-0242-11f2-9a79-93f4f5b28d02/w:1024/p:16x9/2c04728c5e92c19d9c46e118f0e7c4ff60d0c0cc.jpg"
+    },
+    {
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News World",
+      "published": "2026-12-27T22:37:54+00:00",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News World",
+      "published": "2026-12-27T21:55:31+00:00",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
+    },
+    {
+      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "source": "The Guardian",
+      "published": "2026-12-27T21:47:29+00:00",
+      "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with FoxDonald Trump reportedly cast Cuba’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also s",
+      "image": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1"
+    },
+    {
       "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
       "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
       "source": "France 24",
@@ -823,52 +951,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "Serbia’s student-backed Saicic projected to win presidential election",
-      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T20:50:19+00:00",
-      "summary": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
-      "image": ""
-    },
-    {
-      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-      "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T20:45:19+00:00",
-      "summary": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
-      "image": ""
-    },
-    {
       "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
       "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
       "source": "France 24",
       "published": "2026-12-27T20:41:01+00:00",
       "summary": "",
       "image": ""
-    },
-    {
-      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T20:37:26+00:00",
-      "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
-      "image": ""
-    },
-    {
-      "title": "Can Iraq’s PM bring armed factions under government control?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T19:53:49+00:00",
-      "summary": "He has pledged to end their activities within six months.",
-      "image": ""
-    },
-    {
-      "title": "Caribbean countries offer to mediate talks between Cuba and the US",
-      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-      "source": "The Guardian",
-      "published": "2026-12-27T19:52:14+00:00",
-      "summary": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensionsThe Caribbean Community (Caricom) on Sunday offered to mediate talks between Cuba and the US, as speculation grows that the Trump administration could use military force to oust Cuba’s communist government, whi",
-      "image": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1"
     },
     {
       "title": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
@@ -879,68 +967,12 @@
       "image": "https://s.france24.com/media/display/e38d5d0a-0231-11f2-b6d0-dda51d11c6f2/w:1024/p:16x9/AP26361705228602.jpg"
     },
     {
-      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T19:27:35+00:00",
-      "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
-      "image": ""
-    },
-    {
-      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T19:20:39+00:00",
-      "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-      "image": ""
-    },
-    {
       "title": "Inside the student movement reshaping Serbia",
       "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
       "source": "France 24",
       "published": "2026-12-27T19:06:15+00:00",
       "summary": "Serbians voted for a new president this Sunday, two months after a student-backed movement swept to victory in parliamentary elections.\n \nWhat is it that made their campaign work? For more, FRANCE 24 spoke to political consultant Dušan Milenković.",
       "image": "https://s.france24.com/media/display/3883c1f4-0224-11f2-b274-b345180e84f4/w:1024/p:16x9/EN-20261227-190101-190916-CS.jpg"
-    },
-    {
-      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T19:04:23+00:00",
-      "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
-      "image": ""
-    },
-    {
-      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T18:46:51+00:00",
-      "summary": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
-      "image": ""
-    },
-    {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News World",
-      "published": "2026-12-27T18:18:37+00:00",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T18:04:36+00:00",
-      "summary": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
-      "image": ""
-    },
-    {
-      "title": "Ebola cases soar to 14,000 in DR Congo",
-      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T18:01:45+00:00",
-      "summary": "A sharp surge from the previous day&#039;s numbers and the latest in the country&#039;s fastest-growing Ebola outbreak.",
-      "image": ""
     },
     {
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -983,14 +1015,6 @@
       "image": ""
     },
     {
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News World",
-      "published": "2026-12-27T15:37:15+00:00",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
-    },
-    {
       "title": "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
       "url": "https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town",
       "source": "France 24",
@@ -999,36 +1023,12 @@
       "image": "https://s.france24.com/media/display/30f53e86-0111-11f2-b711-216aed18483f/w:1024/p:16x9/Semaine-solstice.jpg"
     },
     {
-      "title": "France designates de Gaulle home a historic monument",
-      "url": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument",
-      "source": "France 24",
-      "published": "2026-12-27T14:21:48+00:00",
-      "summary": "The former home of France's wartime leader Charles de Gaulle has been designated a historic monument and is set to remain in the family, the culture ministry announced Sunday.",
-      "image": "https://s.france24.com/media/display/d94d6820-0200-11f2-ab53-93f4f5b28d02/w:1024/p:16x9/83cc4a494e8c4040d2fbef65b0443ad472548542.jpg"
-    },
-    {
-      "title": "Hezbollah commander killed near Beirut",
-      "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
-      "source": "France 24",
-      "published": "2026-12-27T13:36:18+00:00",
-      "summary": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death o",
-      "image": "https://s.france24.com/media/display/45e9fc3c-01f7-11f2-a229-c96e65c7c051/w:1024/p:16x9/EN-20261227-140149-140321-CS.jpg"
-    },
-    {
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News World",
       "published": "2026-12-27T13:34:38+00:00",
       "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Ex PM Hasina to return to Bangladesh",
-      "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
-      "source": "France 24",
-      "published": "2026-12-27T13:17:31+00:00",
-      "summary": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown on",
-      "image": "https://s.france24.com/media/display/cd3f8a54-01f6-11f2-bd72-b345180e84f4/w:1024/p:16x9/EN-20261227-131411-131557-CS.jpg"
     },
     {
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
@@ -1129,19 +1129,99 @@
   ],
   "tech_news": [
     {
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "source": "Hacker News",
+      "published": "2026-12-28T01:14:56+00:00",
+      "summary": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on!Still early stage, lots of bugs included, but that's what we're building things like this for, right?Video: https://www.youtube.com/watch?v=cS_yhG3PGwIPS: Also, belated Merry Christmas ",
+      "image": ""
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "source": "Hacker News",
+      "published": "2026-12-28T00:56:44+00:00",
+      "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/\nComments URL: https://news.ycombinator.com/item?id=51080048\nPoints: 54\n# Comments: 20",
+      "image": ""
+    },
+    {
+      "title": "I want my MTV Rewind",
+      "url": "https://wantmymtv.org/",
+      "source": "Hacker News",
+      "published": "2026-12-28T00:54:50+00:00",
+      "summary": "Article URL: https://wantmymtv.org/\nComments URL: https://news.ycombinator.com/item?id=51080029\nPoints: 3\n# Comments: 0",
+      "image": ""
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "source": "Hacker News",
+      "published": "2026-12-28T00:46:43+00:00",
+      "summary": "Article URL: https://status.ansible.community\nComments URL: https://news.ycombinator.com/item?id=51079983\nPoints: 22\n# Comments: 2",
+      "image": ""
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://int08h.com/post/how-cooked-are-your-keys/",
+      "source": "Hacker News",
+      "published": "2026-12-28T00:44:18+00:00",
+      "summary": "Article URL: https://int08h.com/post/how-cooked-are-your-keys/\nComments URL: https://news.ycombinator.com/item?id=51079971\nPoints: 6\n# Comments: 2",
+      "image": ""
+    },
+    {
+      "title": "Open Source Is Broken",
+      "url": "https://kerrick.blog/articles/2026/open-source-is-broken/",
+      "source": "Hacker News",
+      "published": "2026-12-28T00:25:12+00:00",
+      "summary": "Article URL: https://kerrick.blog/articles/2026/open-source-is-broken/\nComments URL: https://news.ycombinator.com/item?id=51079836\nPoints: 17\n# Comments: 4",
+      "image": ""
+    },
+    {
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "source": "Hacker News",
+      "published": "2026-12-28T00:21:13+00:00",
+      "summary": "Article URL: https://echo.ls/smb1-ace/\nComments URL: https://news.ycombinator.com/item?id=51079811\nPoints: 7\n# Comments: 0",
+      "image": ""
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "Hacker News",
+      "published": "2026-12-28T00:19:36+00:00",
+      "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/\nComments URL: https://news.ycombinator.com/item?id=51079804\nPoints: 9\n# Comments: 0",
+      "image": ""
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T22:15:00+00:00",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "image": ""
+    },
+    {
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T22:00:00+00:00",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "image": ""
+    },
+    {
+      "title": "Everything Wrong With Anubis's default configuration",
+      "url": "https://hackerdude.tech/vault/Anubis/",
+      "source": "Hacker News",
+      "published": "2026-12-27T21:31:43+00:00",
+      "summary": "Article URL: https://hackerdude.tech/vault/Anubis/\nComments URL: https://news.ycombinator.com/item?id=51078422\nPoints: 64\n# Comments: 39",
+      "image": ""
+    },
+    {
       "title": "Elizabeth Holmes has a new legal team",
       "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
       "source": "TechCrunch",
       "published": "2026-12-27T20:46:37+00:00",
       "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-      "image": ""
-    },
-    {
-      "title": "The anime girl blocking bots from websites",
-      "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-      "source": "Hacker News",
-      "published": "2026-12-27T19:34:00+00:00",
-      "summary": "Article URL: https://www.keyspace.blog/p/the-anime-girl-protecting-websites\nComments URL: https://news.ycombinator.com/item?id=51077295\nPoints: 55\n# Comments: 70",
       "image": ""
     },
     {
@@ -1157,7 +1237,7 @@
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "source": "Hacker News",
       "published": "2026-12-27T19:28:49+00:00",
-      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de\nComments URL: https://news.ycombinator.com/item?id=51077249\nPoints: 82\n# Comments: 26",
+      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de\nComments URL: https://news.ycombinator.com/item?id=51077249\nPoints: 176\n# Comments: 110",
       "image": ""
     },
     {
@@ -1165,7 +1245,7 @@
       "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
       "source": "Hacker News",
       "published": "2026-12-27T19:02:55+00:00",
-      "summary": "Article URL: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/\nComments URL: https://news.ycombinator.com/item?id=51076992\nPoints: 11\n# Comments: 2",
+      "summary": "Article URL: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/\nComments URL: https://news.ycombinator.com/item?id=51076992\nPoints: 52\n# Comments: 8",
       "image": ""
     },
     {
@@ -1173,7 +1253,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
       "source": "Hacker News",
       "published": "2026-12-27T18:46:34+00:00",
-      "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm\nComments URL: https://news.ycombinator.com/item?id=51076855\nPoints: 138\n# Comments: 49",
+      "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm\nComments URL: https://news.ycombinator.com/item?id=51076855\nPoints: 282\n# Comments: 99",
       "image": ""
     },
     {
@@ -1217,19 +1297,11 @@
       "image": ""
     },
     {
-      "title": "Windows 3.1 source code leaked",
-      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-      "source": "Hacker News",
-      "published": "2026-12-27T16:58:30+00:00",
-      "summary": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/\nComments URL: https://news.ycombinator.com/item?id=51075782\nPoints: 96\n# Comments: 18",
-      "image": ""
-    },
-    {
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
       "source": "Hacker News",
       "published": "2026-12-27T16:51:00+00:00",
-      "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/\nComments URL: https://news.ycombinator.com/item?id=51075712\nPoints: 347\n# Comments: 64",
+      "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/\nComments URL: https://news.ycombinator.com/item?id=51075712\nPoints: 461\n# Comments: 87",
       "image": ""
     },
     {
@@ -1237,7 +1309,7 @@
       "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
       "source": "Hacker News",
       "published": "2026-12-27T16:16:26+00:00",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers\nComments URL: https://news.ycombinator.com/item?id=51075346\nPoints: 51\n# Comments: 3",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers\nComments URL: https://news.ycombinator.com/item?id=51075346\nPoints: 80\n# Comments: 10",
       "image": ""
     },
     {
@@ -1245,23 +1317,7 @@
       "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
       "source": "Hacker News",
       "published": "2026-12-27T15:05:27+00:00",
-      "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html\nComments URL: https://news.ycombinator.com/item?id=51074580\nPoints: 177\n# Comments: 85",
-      "image": ""
-    },
-    {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "source": "Hacker News",
-      "published": "2026-12-27T15:02:38+00:00",
-      "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/\nComments URL: https://news.ycombinator.com/item?id=51074546\nPoints: 545\n# Comments: 230",
-      "image": ""
-    },
-    {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Hacker News",
-      "published": "2026-12-27T15:01:07+00:00",
-      "summary": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\nComments URL: https://news.ycombinator.com/item?id=51074534\nPoints: 159\n# Comments: 186",
+      "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html\nComments URL: https://news.ycombinator.com/item?id=51074580\nPoints: 223\n# Comments: 100",
       "image": ""
     },
     {
@@ -1273,44 +1329,12 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466"
     },
     {
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "source": "Hacker News",
-      "published": "2026-12-27T13:45:12+00:00",
-      "summary": "Article URL: https://tinyapps.org/\nComments URL: https://news.ycombinator.com/item?id=51073734\nPoints: 269\n# Comments: 48",
-      "image": ""
-    },
-    {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News",
-      "published": "2026-12-27T13:29:24+00:00",
-      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share\nComments URL: https://news.ycombinator.com/item?id=51073598\nPoints: 301\n# Comments: 216",
-      "image": ""
-    },
-    {
       "title": "How China’s EVs became an existential threat to the US",
       "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
       "source": "The Verge",
       "published": "2026-12-27T12:00:00+00:00",
       "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in c",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "source": "Hacker News",
-      "published": "2026-12-27T11:10:56+00:00",
-      "summary": "Article URL: https://eprint.iacr.org/2026/3595\nComments URL: https://news.ycombinator.com/item?id=51072633\nPoints: 484\n# Comments: 155",
-      "image": ""
-    },
-    {
-      "title": "He was one of the world’s most wanted men, so he bought a west African country",
-      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-      "source": "Hacker News",
-      "published": "2026-12-27T10:48:46+00:00",
-      "summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain...\n\nComments URL: https://news.ycombinator.com/item?id=51072509\nPoints: 253\n# Comments: 118",
-      "image": ""
     },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -1433,14 +1457,6 @@
       "image": "https://technext24.com/wp-content/uploads/2026/11/Your-paragraph-text-16.png"
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "published": "2026-12-24T22:32:42+00:00",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "image": ""
-    },
-    {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "source": "The Verge",
@@ -1455,14 +1471,6 @@
       "published": "2026-12-24T17:08:31+00:00",
       "summary": "An unauthorised access incident involving Keystone Bank’s API led to an unlawful fund transfer scheme, according to the&#8230;",
       "image": "https://technext24.com/wp-content/uploads/2026/12/image-92.png"
-    },
-    {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "source": "TechCrunch",
-      "published": "2026-12-24T16:38:02+00:00",
-      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "image": ""
     },
     {
       "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
@@ -1599,14 +1607,6 @@
       "published": "2026-12-21T20:34:23+00:00",
       "summary": "A good photo can stop the scroll. A clear caption can start the sale. Many Nigerian small businesses already post strong photos and short videos. The weak part is often the words under the post. The price is missing. The size is not clear. Buyers don&#8217;t know how to order. So the buyer moves on,",
       "image": "https://www.naijatechguide.com/wp-content/uploads/2026/12/instagram-caption-formula-that-sells-326x206.jpg"
-    },
-    {
-      "title": "Testing 720p AI Video for Mobile App Launch Teasers: Latency, Cost, and Screen-Text Drift",
-      "url": "https://www.naijatechguide.com/testing-720p-ai-video-for-mobile-app-launch-teasers.html",
-      "source": "Naijatechguide",
-      "published": "2026-12-21T20:20:56+00:00",
-      "summary": "Every indie mobile developer eventually runs into the same marketing wall. You finish a clean build, take decent simulator screenshots, and then realize an App Store preview or a short launch clip on social feeds gets far more attention when a real phone moves in natural light rather than sitting in",
-      "image": "https://www.naijatechguide.com/wp-content/uploads/2026/12/Testing-720p-AI-Video-for-Mobile-App-Launch-Teasers-326x206.jpg"
     }
   ],
   "events": [
@@ -1624,14 +1624,6 @@
       "source": "TechCrunch",
       "published": "2026-12-27T15:00:00+00:00",
       "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "image": ""
-    },
-    {
-      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-      "url": "https://news.ycombinator.com/item?id=51073273",
-      "source": "Hacker News",
-      "published": "2026-12-27T12:48:39+00:00",
-      "summary": "Intro:Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting.It could be an exp",
       "image": ""
     },
     {
@@ -1693,6 +1685,102 @@
   ],
   "football_news": [
     {
+      "title": "Who has made Troy's Premier League team of the week?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T23:56:04+00:00",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png"
+    },
+    {
+      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T23:21:56+00:00",
+      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "How Rashford gave Man Utd something different in number nine role",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T23:21:05+00:00",
+      "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Highlights: Littler wins battle of the showboaters!",
+      "url": "https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T23:18:00+00:00",
+      "summary": "Luke Littler showed his class as defending champion as he held off a strong challenge from the flamboyant Scott Williams.",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-luke-littler-highlights_7442789.jpg?20261228000546"
+    },
+    {
+      "title": "Littler continues title charge after Greaves makes Ally Pally history",
+      "url": "https://www.skysports.com/darts/news/12040/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T23:05:00+00:00",
+      "summary": "Beau Greaves made more history at the World Darts Championship, as Luke Littler continued his title charge and Martin Schindler produced nine-dart magic at Alexandra Palace.",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-luke-littler-darts_7442788.jpg?20261227235626"
+    },
+    {
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T23:01:46+00:00",
+      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg"
+    },
+    {
+      "title": "Should Arsenal's goal have been ruled out for handball?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T23:01:18+00:00",
+      "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Highlights: Greaves makes history with sensational win over Drayton",
+      "url": "https://www.skysports.com/watch/video/13627973/highlights-beau-greaves-makes-history-with-sensational-win-over-jack-drayton",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T23:01:00+00:00",
+      "summary": "Beau Greaves became the first woman to reach the fourth round of the World Darts Championship with a brilliant 4-2 win against Jack Drayton.",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-beau-greaves-darts_7442790.jpg?20261228000748"
+    },
+    {
+      "title": "Debutants Motor City upset McIlroy's Boston Common for first win",
+      "url": "https://www.skysports.com/watch/video/13627966/tgl-highlights-debutants-motor-city-upset-mcilroys-boston-common-for-first-win",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T22:17:00+00:00",
+      "summary": "Highlights of the TGL match between the Boston Common Golf and Motor City Golf Club.",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tgl-golf-highlight_7442752.jpg?20261227222745"
+    },
+    {
+      "title": "LA holds off Woods' Jupiter Links to take season opener win",
+      "url": "https://www.skysports.com/watch/video/13627961/tgl-highlights-la-holds-off-woods-jupiter-links-to-take-season-opener-win",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T22:01:00+00:00",
+      "summary": "Highlights of the TGL match between Jupiter Links GC and Los Angeles Golf Club.",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tgl-highlights_7442738.jpg?20261227221016"
+    },
+    {
+      "title": "History for Greaves! Beau savours 'mind-blowing' win to extend Ally Pally run",
+      "url": "https://www.skysports.com/darts/news/12040/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T22:00:00+00:00",
+      "summary": "Beau Greaves admits it's \"mind-blowing\" to have created history at the World Darts Championship by beating Jack Drayton 4-2 and becoming the first woman ever to reach the fourth round.",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-beau-greaves-darts_7442751.jpg?20261227222707"
+    },
+    {
+      "title": "Keane: 'Complacent' Arsenal slacking and giving teams hope",
+      "url": "https://www.skysports.com/football/news/12040/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T22:00:00+00:00",
+      "summary": "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace.",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-rice_7442757.jpg?20261227224006"
+    },
+    {
       "title": "Disasi header earns Palace deserved draw against Arsenal",
       "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
@@ -1733,14 +1821,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "2026-12-27T21:30:23+00:00",
-      "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg"
-    },
-    {
       "title": "Pochettino backs Rashford ‘quality’ to dig Man United out of trouble",
       "url": "https://www.vanguardngr.com/2026/12/pochettino-backs-rashford-quality-to-dig-man-united-out-of-trouble/",
       "source": "Vanguard Sports",
@@ -1770,7 +1850,7 @@
       "source": "BBC Sport Football",
       "published": "2026-12-27T21:09:17+00:00",
       "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1670/live/31f4c100-0236-11f2-ba97-611a076c63cf.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16b6/live/d746e710-023f-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "title": "Struggling Crystal Palace Hold Arsenal To 1-1 Draw",
@@ -1779,38 +1859,6 @@
       "published": "2026-12-27T21:05:54+00:00",
       "summary": "Crystal Palace held Premier League leaders Arsenal to a 1-1 draw at Selhurst Park on Sunday. Axel Disasi&#8217;s late header cancelled out Kai Havertz&#8217;s opener as Arsenal dropped two vital points in the title race. Palace started the day bottom of the table after Manchester United&#8217;s 2-0 ",
       "image": ""
-    },
-    {
-      "title": "Crystal Palace fight back to frustrate Arsenal in draw",
-      "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
-      "source": "Sky Sports Football",
-      "published": "2026-12-27T21:00:00+00:00",
-      "summary": "Crystal Palace fought back from a goal down to claim a 1-1 draw against leaders Arsenal at Selhurst Park.",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-axel-disasi-premier-league_7442681.jpg?20261227204351"
-    },
-    {
-      "title": "Tiger: I want to play at the majors in 2027",
-      "url": "https://www.skysports.com/watch/video/13627944/tiger-woods-hopes-to-play-at-the-majors-in-2027",
-      "source": "Sky Sports Football",
-      "published": "2026-12-27T20:50:00+00:00",
-      "summary": "Tiger Woods looks ahead to 2027, where he hopes to compete in major championships.",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-golf-tiger-woods_7442690.jpg?20261227205850"
-    },
-    {
-      "title": "Inter weigh up Donnarumma move  - Monday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "2026-12-27T20:48:13+00:00",
-      "summary": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png"
-    },
-    {
-      "title": "'Embarrassing...should be a RED' - Gary Neville slams players for exaggerating contact",
-      "url": "https://www.skysports.com/watch/video/13627939/gary-neville-slams-players-for-exaggerating-contact-and-suggests-red-card-as-punishment",
-      "source": "Sky Sports Football",
-      "published": "2026-12-27T20:39:00+00:00",
-      "summary": "Gary Neville has believes that players should receive a red card for exaggerating contact made during the game.",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-neville-red-card_7442689.jpg?20261227205658"
     },
     {
       "title": "Fofana Must Apologise To Chelsea Fans  –Alonso",
@@ -1829,14 +1877,6 @@
       "image": ""
     },
     {
-      "title": "Majestic Martin! Schindler hits first NINE DARTER at Ally Pally in TWO YEARS",
-      "url": "https://www.skysports.com/watch/video/13627937/majestic-martin-schindler-hits-first-9-darter-at-ally-pally-since-2025",
-      "source": "Sky Sports Football",
-      "published": "2026-12-27T20:25:00+00:00",
-      "summary": "Martin Schindler produced perfect darts to hit the first nine-darter on the Ally Pally stage since 2024.",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-martin-schindler_7442666.jpg?20261227203011"
-    },
-    {
       "title": "Report: Ola Aina gets Forest’s January answer as Muñoz holds on",
       "url": "https://soccernet.ng/2026/12/ola-aina-nottingham-forest-january-exit-munoz-everton.html",
       "source": "Soccernet NG",
@@ -1845,28 +1885,12 @@
       "image": "https://soccernet.ng/thumbor/GLVWusXwpp5XpstH2MKXMMCR6Vc=/1600x900/smart/filters:format(webp)/https%3A%2F%2Fmedia.soccernet.ng%2Fmain%2F2026%2F12%2F1086206491.jpg"
     },
     {
-      "title": "Greaves level with Drayton after Schindler's nine-dart magic LIVE!",
+      "title": "'It would have been adios!' - Littler feared deciding set threat against Williams",
       "url": "https://www.skysports.com/darts/live-blog/12040/13627281/world-darts-championship-rob-cross-beau-greaves-and-luke-littler-in-third-round-action-at-alexandra-palace",
       "source": "Sky Sports Football",
       "published": "2026-12-27T19:47:00+00:00",
       "summary": "",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-darts-beau-greaves_7442698.jpg?20261227212046"
-    },
-    {
-      "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
-      "url": "https://www.skysports.com/football/news/12040/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
-      "source": "Sky Sports Football",
-      "published": "2026-12-27T19:36:00+00:00",
-      "summary": "Manchester United boss Mauricio Pochettino has insisted Marcus Rashford's departure is \"not on the table\" amid reports linking the forward with a January move to Bayern Munich.",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-rashford-manchester-united_7442643.jpg?20261227194221"
-    },
-    {
-      "title": "Wood: England have the edge over SA  - but it'll be a grandstand finish",
-      "url": "https://www.skysports.com/cricket/news/12040/13627913/mark-wood-believes-england-have-the-edge-over-south-africa-in-the-second-test-despite-hosts-taking-the-lead-on-day-two",
-      "source": "Sky Sports Football",
-      "published": "2026-12-27T19:22:00+00:00",
-      "summary": "Mark Wood says England have the edge over South Africa despite the hosts taking a 63-run lead at stumps on day two but believes it will be a \"grandstand finish\" at Centurion.",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-joe-root_7442610.jpg?20261227184734"
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-scott-williams-luke-littler_7442770.jpg?20261227230539"
     },
     {
       "title": "Emmanuel Fernandez: An early header at Kilmarnock, and a £25m price",
@@ -1901,28 +1925,12 @@
       "image": ""
     },
     {
-      "title": "Rashford to the rescue as Man Utd win to move out of drop zone",
-      "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
-      "source": "Sky Sports Football",
-      "published": "2026-12-27T18:30:00+00:00",
-      "summary": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-marcus-rashford-premier-league_7442576.jpg?20261227174331"
-    },
-    {
       "title": "Rafiu Durosinmi returns, but Genk’s derby turns on three offside flags",
       "url": "https://soccernet.ng/2026/12/rafiu-durosinmi-genk-lommel-return-offside-derby.html",
       "source": "Soccernet NG",
       "published": "2026-12-27T18:14:11+00:00",
       "summary": "Rafiu Durosinmi came off the bench for Genk after his hamstring scare, but Lommel won the Limburg derby 1-0 with a 74th-minute penalty at the Cegeka Arena.",
       "image": "https://soccernet.ng/thumbor/EEFuIxxIdX2OCPVPKeXv6DN28Uc=/1600x900/smart/filters:format(webp)/https%3A%2F%2Fmedia.soccernet.ng%2Fmain%2F2026%2F12%2F1087546560.jpg"
-    },
-    {
-      "title": "Joao Pedro among world's best, says Alonso... but is striker injured again?",
-      "url": "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
-      "source": "Sky Sports Football",
-      "published": "2026-12-27T17:13:00+00:00",
-      "summary": "Chelsea manager Xabi Alonso labelled&#160;Joao Pedro&#160;one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joao-pedro-xabi-alonso_7442621.jpg?20261227190436"
     },
     {
       "title": "Super Eagles news: The goalkeeper numbers Chelle takes into March",
@@ -1955,14 +1963,6 @@
       "published": "2026-12-27T16:23:14+00:00",
       "summary": "Frank Onyeka was an unused substitute as Coventry City suffered a 3-1 home defeat to Chelsea at the CBS Arena on Sunday. Onyeka has made 11 league appearances for Frank Lampard&#8217;s side this season. Chelsea took an early lead through Brazil international Joao Pedro, who calmly finished after bei",
       "image": ""
-    },
-    {
-      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "2026-12-27T16:20:12+00:00",
-      "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg"
     },
     {
       "title": "EPL: Joao Pedro’s hat-trick helps Chelsea down Lampard’s Coventry 3-1",
@@ -2005,12 +2005,20 @@
       "image": ""
     },
     {
-      "title": "England revived by Atkinson fifty on gripping second day at Centurion",
-      "url": "https://www.skysports.com/cricket/news/12040/13627841/england-revived-by-gus-atkinson-fifty-on-day-two-of-second-test-before-south-africa-close-with-lead-of-63-runs",
+      "title": "Six Kings Slam: Zverev sets up Djokovic semi-final, Musetti to face Alcaraz",
+      "url": "https://www.skysports.com/tennis/news/12040/13627869/six-kings-slam-alexander-zverev-sets-up-novak-djokovic-semi-final-lorenzo-musetti-to-face-carlos-alcaraz",
       "source": "Sky Sports Football",
-      "published": "2026-12-27T15:30:00+00:00",
-      "summary": "Gus Atkinson's counter-attacking half-century from the No 8 spot helped England carve out a narrow first-innings lead before South Africa closed on 83-2  with an advantage of 63 runs on an absorbing second day of the second Test at Centurion.",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-gus-atkinson-england_7442382.jpg?20261227132756"
+      "published": "2026-12-27T15:29:00+00:00",
+      "summary": "Alexander Zverev set up a&#160;2026 Six Kings Slam semi-final vs Novak Djokovic following a 7-6 (7-5) 6-3 win over Casper Ruud, while late call-up Lorenzo Musetti defeated Daniil Medvedev 7-5 6-3 to progress to a tie with Carlos Alcaraz.&#160;",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-zverev-tennis_7442760.jpg?20261227225643"
+    },
+    {
+      "title": "Munster secure first home win vs Leinster since 2018 in fiery derby",
+      "url": "https://www.skysports.com/rugby-union/munster-vs-leinster/report/112490",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T15:26:00+00:00",
+      "summary": "Munster secured their first home victory over Leinster since 2018 as they produced a performance full of brawn and grit to win a fiery grudge match 24-7 at Thomond Park.",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-gleeson-kendellen_7442750.jpg?20261227222704"
     },
     {
       "title": "Rooney: Blame Everton Owners, Not Moyes For Club Slump",
@@ -2101,22 +2109,6 @@
       "image": "https://cdn.vanguardngr.com/wp-content/uploads/2014/05/Omorodion.jpg"
     },
     {
-      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "2026-12-26T22:37:47+00:00",
-      "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Contentious Hull equaliser earns draw with Liverpool",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "2026-12-26T22:37:30+00:00",
-      "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg"
-    },
-    {
       "title": "Man City defeat Newcastle despite another Donnarumma howler",
       "url": "https://www.vanguardngr.com/2026/12/man-city-defeat-newcastle-despite-another-donnarumma-howler/",
       "source": "Vanguard Sports",
@@ -2175,6 +2167,14 @@
   ],
   "worldcup": {
     "news": [
+      {
+        "title": "Six Kings Slam: Zverev sets up Djokovic semi-final, Musetti to face Alcaraz",
+        "url": "https://www.skysports.com/tennis/news/12040/13627869/six-kings-slam-alexander-zverev-sets-up-novak-djokovic-semi-final-lorenzo-musetti-to-face-carlos-alcaraz",
+        "source": "Sky Sports",
+        "published": "2026-12-27T15:29:00+00:00",
+        "summary": "Alexander Zverev set up a&#160;2026 Six Kings Slam semi-final vs Novak Djokovic following a 7-6 (7-5) 6-3 win over Casper Ruud, while late call-up Lorenzo Musetti defeated Daniil Medvedev 7-5 6-3 to progress to a tie with Carlos Alcaraz.&#160;",
+        "image": "https://e1.365dm.com/26/12/1920x1080/skysports-zverev-tennis_7442760.jpg?20261227225643"
+      },
       {
         "title": "Belgian FA considers legal action against Fifa over Balogun",
         "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
@@ -2299,6 +2299,14 @@
     "fixtures": []
   },
   "editorial_news": [
+    {
+      "title": "BORDER CONTROL AND ILLEGAL ARMS",
+      "url": "https://www.thisdaylive.com/2026/12/28/border-control-and-illegal-arms/",
+      "source": "ThisDay Editorial",
+      "published": "2026-12-28T01:30:39+00:00",
+      "summary": "The Nigeria Customs is on the right path in stemming border insecurity On 8 July this year, a container arrived at the Tin Can Island Port in Lagos aboard the",
+      "image": ""
+    },
     {
       "title": "Open Letter (V) to His Excellency, President Bola Ahmed Tinubu, GCFR: Nigeria’s refineries and the lessons we must not forget, By Dan D. Kunle",
       "url": "https://www.premiumtimesng.com/opinion/935154-open-letter-v-to-his-excellency-president-bola-ahmed-tinubu-gcfr-nigerias-refineries-and-the-lessons-we-must-not-forget-by-dan-d-kunle.html",
@@ -2546,17 +2554,113 @@
       "published": "2026-12-20T23:00:00+00:00",
       "summary": "At the height of the anti-immigrant protests and mobilization that swept parts of South Africa in June, protesters chanted “Abahambe!” or “Maba hamba!” meaning “They must go” in isiZulu. The frustration behind those protests is real, but it is misdirected. South Africa’s unemployment rate rose to 33",
       "image": "https://tribuneonlineng.com/wp-content/uploads/2026/04/20230701_BLP509-e1775488360542.avif"
-    },
-    {
-      "title": "YET ANOTHER NATIONAL GRID COLLAPSE",
-      "url": "https://www.thisdaylive.com/2026/12/20/yet-another-national-grid-collapse/",
-      "source": "ThisDay Editorial",
-      "published": "2026-12-20T01:26:49+00:00",
-      "summary": "After more than a decade of privatisation, the country is still ill-prepared to light up homes&#160; When, amid the prevailing hardship occasioned by the withdrawal of petrol subsidy and the",
-      "image": ""
     }
   ],
   "finance_news": [
+    {
+      "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T01:30:00+00:00",
+      "summary": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
+      "image": ""
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-28T01:02:00+00:00",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "image": "https://images.mktw.net/im-81259084"
+    },
+    {
+      "title": "Japan’s Education Minister Quits in Fresh Blow to Takaichi",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T00:41:46+00:00",
+      "summary": "Japan’s scandal-hit education minister submitted his resignation to Prime Minister Sanae Takaichi, he told reporters, becoming the second minister to step down in her year-old administration.",
+      "image": ""
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-28T00:30:00+00:00",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "image": "https://images.mktw.net/im-88436405"
+    },
+    {
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-28T00:15:00+00:00",
+      "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "image": "https://images.mktw.net/im-56326553"
+    },
+    {
+      "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T00:06:55+00:00",
+      "summary": "Gold edged lower at the start of a holiday-shortened week as investors tracked renewed clashes in the Middle East.",
+      "image": ""
+    },
+    {
+      "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-27T23:27:04+00:00",
+      "summary": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
+      "image": ""
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 28",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-27T23:05:58+00:00",
+      "summary": "Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as tanker attacks continued.",
+      "image": ""
+    },
+    {
+      "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-27T23:00:00+00:00",
+      "summary": "Malaysia is heading into another week of political uncertainty as a breakdown in relations between Prime Minister Anwar Ibrahim and one-time ally Ahmad Zahid Hamidi strains the ruling coalition, with a push to bring forward national elections adding to the pressure.",
+      "image": ""
+    },
+    {
+      "title": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-27T22:59:02+00:00",
+      "summary": "Bangladesh ordered troops into the border district of Jashore amid mounting unrest as the party of ousted leader Sheikh Hasina said she will return from exile in India.",
+      "image": ""
+    },
+    {
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-27T22:56:00+00:00",
+      "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+      "image": "https://images.mktw.net/im-29492890"
+    },
+    {
+      "title": "Asian Stocks, Nasdaq Futures Slip on Chip Concerns: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-27T22:04:48+00:00",
+      "summary": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the year’s final trading week. Crude oil also declined.",
+      "image": ""
+    },
+    {
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-27T21:54:00+00:00",
+      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "image": "https://images.mktw.net/im-55163284"
+    },
     {
       "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
       "url": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
@@ -2579,14 +2683,6 @@
       "source": "Bloomberg Markets",
       "published": "2026-12-27T20:00:00+00:00",
       "summary": "The US Treasury market’s focus in the final days of the year will turn toward the minutes of the Federal Reserve’s latest policy meeting, as trading winds down in a holiday-shortened week.",
-      "image": ""
-    },
-    {
-      "title": "Guyana to Decide Whether to Downgrade Cuba Ties After Summit",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/guyana-to-decide-whether-to-downgrade-cuba-ties-after-summit",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T19:38:01+00:00",
-      "summary": "Guyanese President Irfaan Ali said Sunday he will decide whether to downgrade diplomatic relations with Cuba after he meets with regional leaders on Tuesday at US President Donald Trump’s Mar-a-Lago residence in Palm Beach, Florida.",
       "image": ""
     },
     {
@@ -2630,95 +2726,55 @@
       "image": "https://images.mktw.net/im-49276467"
     },
     {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-27T15:30:00+00:00",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "image": "https://images.mktw.net/im-88436405"
-    },
-    {
       "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
       "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "published": "2026-12-27T15:25:00+00:00",
       "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
       "image": "https://images.mktw.net/im-19513598"
-    },
-    {
-      "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T14:52:45+00:00",
-      "summary": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts David Gura and Christin",
-      "image": ""
-    },
-    {
-      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-27T14:15:00+00:00",
-      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-      "image": "https://images.mktw.net/im-45176413"
-    },
-    {
-      "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-      "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-27T14:00:00+00:00",
-      "summary": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
-      "image": "https://images.mktw.net/im-04397955"
-    },
-    {
-      "title": "Food and Dining Trends to Watch in 2027",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T13:59:22+00:00",
-      "summary": "Bloomberg Pursuits Food Editor Kate Krader joins Bloomberg This Weekend to discuss the food and dining trends expected to shape 2027, including growing demand for protein, fiber and wellness-focused products. Speaking with David Gura, Christina Ruffini and Lisa Mateo, Krader also explores the resurg",
-      "image": ""
-    },
-    {
-      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-27T13:15:00+00:00",
-      "summary": "“Her employer does not offer any retirement plan.”",
-      "image": "https://images.mktw.net/im-85577589"
-    },
-    {
-      "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-      "url": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-27T13:15:00+00:00",
-      "summary": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
-      "image": "https://images.mktw.net/im-30282472"
-    },
-    {
-      "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T08:19:36+00:00",
-      "summary": "Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power failure disrupted essential services in freezing temperatures.",
-      "image": ""
-    },
-    {
-      "title": "Botswana Minister on De Beers and Diamond Outlook",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T05:00:32+00:00",
-      "summary": "Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market will never be the same,",
-      "image": ""
-    },
-    {
-      "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T04:15:02+00:00",
-      "summary": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday.",
-      "image": ""
     }
   ],
   "celeb_news": [
+    {
+      "title": "Diane Russet Earns First Class Honours in Business Management From the University of Buckingham",
+      "url": "https://www.bellanaija.com/2026/12/diane-russet-first-class-university-of-buckingham/",
+      "source": "BellaNaija",
+      "published": "2026-12-27T23:38:15+00:00",
+      "summary": "Former Big Brother Naija star, actress, and AMVCA-winning producer Diane Russet has graduated with First Class Honours in Business Management with Entrepreneurship from the University of Buckingham. \nThe post Diane Russet Earns First Class Honours in Business Management From the University of Buckin",
+      "image": "https://www.bellanaija.com/wp-content/uploads/2026/12/SaveClip.App_958107867_1214074654429493_8877666533436121906_n-scaled.jpg"
+    },
+    {
+      "title": "From Asake to Ayra Starr: 13 Nigerian Albums That Defined 2026",
+      "url": "https://www.bellanaija.com/2026/12/13-nigerian-albums-2026/",
+      "source": "BellaNaija",
+      "published": "2026-12-27T23:04:40+00:00",
+      "summary": "Thirteen Nigerian albums shaped 2026, from Asake’s M$NEY and Omah Lay’s Clarity of Mind to Grammy-nominated LPs Oriadé and Starrgirl.\nThe post From Asake to Ayra Starr: 13 Nigerian Albums That Defined 2026 appeared first on BellaNaija - Showcasing Africa to the world. Read today!.",
+      "image": "https://www.bellanaija.com/wp-content/uploads/2026/12/Bonang-Matheba-and-Her-Nigerian-Glam-Team_Miss-South-Africa-2024-Finale-10-1.jpg"
+    },
+    {
+      "title": "2027 Elections: “You Will Answer For The Consequences” – ADC Warns Tinubu Over Alleged Plot To Block Atiku, Other Candidates",
+      "url": "https://www.informationng.com/2026/12/2027-elections-you-will-answer-for-the-consequences-adc-warns-tinubu-over-alleged-plot-to-block-atiku-other-candidates.html",
+      "source": "Information Nigeria",
+      "published": "2026-12-27T22:41:19+00:00",
+      "summary": "The African Democratic Congress (ADC) has warned President Bola Tinubu that he will be held responsible for any political crisis that follows an attempt to stop former Vice President Atiku Abubakar and other party candidates from contesting the 2027 general elections. In a statement issued on Sunday",
+      "image": ""
+    },
+    {
+      "title": "“Amen” – Wizkid Responds As Kate Henshaw Prays For Him In Viral Video, Fans Praise Nollywood Actress",
+      "url": "https://www.informationng.com/2026/12/amen-wizkid-responds-as-kate-henshaw-prays-for-him-in-viral-video-fans-praise-nollywood-actress.html",
+      "source": "Information Nigeria",
+      "published": "2026-12-27T22:40:32+00:00",
+      "summary": "Nollywood actress Kate Henshaw has drawn praise online after a video showed her praying for Afrobeats star Wizkid at an event, with the singer responding &#8220;Amen&#8221; as she spoke. The clip has spread widely on social media, with many fans calling it a heartwarming moment. The video, which beg",
+      "image": "https://www.informationng.com/wp-content/uploads/2026/12/images.jpeg"
+    },
+    {
+      "title": "“We Love You” – Tonto Dikeh Celebrates Ex-Husband Churchill On His Birthday, Fans Question Rosy Meurer’s Silence",
+      "url": "https://www.informationng.com/2026/12/we-love-you-tonto-dikeh-celebrates-ex-husband-churchill-on-his-birthday-fans-question-rosy-meurers-silence.html",
+      "source": "Information Nigeria",
+      "published": "2026-12-27T22:38:32+00:00",
+      "summary": "Nollywood actress Tonto Dikeh has celebrated her ex-husband, Olakunle Churchill, on his birthday, and the gesture has left many Nigerians questioning why his current wife, Rosy Meurer, did not mark the day publicly. Dikeh shared a photo of Churchill on her Instagram page on Sunday to mark his birthd",
+      "image": ""
+    },
     {
       "title": "How to Make Creamy Nigerian Coleslaw at Home Using KikiFoodies’ Easy Recipe",
       "url": "https://www.bellanaija.com/2026/12/how-to-make-creamy-nigerian-coleslaw-kikifoodies/",
@@ -2878,46 +2934,6 @@
       "published": "2026-12-27T10:08:53+00:00",
       "summary": "Popular Nigerian cleric and lead pastor of Harvesters International Christian Centre, Pastor Bolaji Idowu, has publicly broken his silence to strongly deny the viral allegations made against him by stylist Callistus Obinna...He insists that the claims circulating on social media platforms are comple",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisSxSMBYGqfI_UX8H1Fi24CvQ9xdYZtpUmxcQ4-OlSrUM-h7IBDsoJWQDQj1syOyRjG4yJ81AtWjMONXti_ZktAxTghwd0H4ixM5CLxDHsM5p6ZmF6KmQk9dVSfX4gZyHRb2qBbi8_o1BHrg_1JTs4OplOvviOqQgPMvmBRV8z3p03xSyPiKTSZFUMGrQ4/s72-w563-h561-c/Screenshot%202026-12-27%20105836.png"
-    },
-    {
-      "title": "Sunday Laugh Memes",
-      "url": "http://www.stelladimokokorkus.com/2026/12/sunday-laugh-memes.html",
-      "source": "SDK Celeb",
-      "published": "2026-12-27T09:00:00+00:00",
-      "summary": "&nbsp;May these meme add to your fulfilled Sunday......",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC1YQMufUmew494D5za1-s0RINKgw4xQzK8b9gcXiPK7b3QVNyKyzWbLtxfcD9yETLrJ7eVEw499XWwefVUbFhtDKPsOL5wxL_2htTLb1w2RYfo5wS55RFTN3H0dcIIjcynd-X-LjKdMswxTLDCRTrrQB_Dnw0xp1sXzoq8194ng4WTIDvmQehQ5mMKE-9/s72-w640-h592-c/WhatsApp%20Image%202026-12-27%20at%2009.08.22%20(4).jpeg"
-    },
-    {
-      "title": "Nigeria Football Federation Announces Death of Former U23 Defender Stephen Bitok",
-      "url": "http://www.stelladimokokorkus.com/2026/12/nigeria-football-federation-announces.html",
-      "source": "SDK Celeb",
-      "published": "2026-12-27T08:00:00+00:00",
-      "summary": "The Nigeria Football Federation (NFF) has officially announced the passing of former Nigerian U23 defender Stephen Bitok.....In an official statement shared via its verified X account, the football governing body confirmed that the former national team player died on the morning of December 26, 2026",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOBbLSo9ofwwHNSsuHbJccS8XaiVFr5tYcRGDmouyOqOLgHODX8uVo7ISwGbgh733jgbxWlPZeyS-W2nvXoLTwRkZaK7DQJMNcSw-Aon957qIrecL_MveAjR6jNXPHCkH0_TUKpeXE4buJwLAg2IfudkecYBf6swOJ998xQQZdh016A_b_p9I9DAqLSkl_/s72-w559-h573-c/Screenshot_20261226_182943.jpg"
-    },
-    {
-      "title": "From Velvet to Tartan: See What Nigerian Celebrity Families Wore for Christmas",
-      "url": "https://www.bellanaija.com/2026/12/nigerian-celebrity-family-christmas-photoshoots-outfits/",
-      "source": "BellaNaija",
-      "published": "2026-12-26T19:58:44+00:00",
-      "summary": "Nigerian celebrity families—from Adekunle Gold, Simi and Priscilla Ojo to Mercy Chinwo, Ini Dima-Okojie, Linda Ejiofor-Suleiman and Johnny Drille—styled coordinated Christmas pyjamas, velvet sets, tartan checks and festive loungewear for their holiday photoshoots.\nThe post From Velvet to Tartan: See",
-      "image": "https://www.bellanaija.com/wp-content/uploads/2026/12/SaveClip.App_981240341_1167845689480097_2491260850051482329_n-scaled.jpg"
-    },
-    {
-      "title": "Lateef & Adebimpe Adedimeji Go All Red for Their First Christmas With Triplets | See Photos",
-      "url": "https://www.bellanaija.com/2026/12/lateef-adedimeji-adebimpe-oyebade-triplets-first-christmas-photoshoot/",
-      "source": "BellaNaija",
-      "published": "2026-12-26T17:39:26+00:00",
-      "summary": "Lateef Adedimeji and Adebimpe Oyebade celebrate their first Christmas with their triplet sons—Rahman, Raheem and Rakeeb—in matching bright red loungewear and festive cowboy hats, five years after their December 2021 wedding.\nThe post Lateef &#038; Adebimpe Adedimeji Go All Red for Their First Christ",
-      "image": "https://www.bellanaija.com/wp-content/uploads/2026/12/SaveClip.App_961348909_2512720419136577_5983542102212163546_n-scaled.jpg"
-    },
-    {
-      "title": "Christmas: Tinubu Says Reforms Are Working But Admits Benefits Yet To Reach Every Nigerian, Urges Compassion",
-      "url": "https://www.informationng.com/2026/12/christmas-tinubu-says-reforms-are-working-but-admits-benefits-yet-to-reach-every-nigerian-urges-compassion.html",
-      "source": "Information Nigeria",
-      "published": "2026-12-26T16:49:24+00:00",
-      "summary": "President Bola Tinubu has urged Nigerians to celebrate Christmas with humility, love and compassion, saying his administration&#8217;s economic reforms are producing results even though the benefits have not yet reached every citizen. In his Christmas message issued by the State House in Abuja on Th",
-      "image": ""
     }
   ],
   "music_news": [
@@ -3051,11 +3067,6 @@
       },
       {
         "type": "trend",
-        "tag": "Merino",
-        "url": "https://x.com/search?q=Merino&src=trend_click"
-      },
-      {
-        "type": "trend",
         "tag": "Arteta",
         "url": "https://x.com/search?q=Arteta&src=trend_click"
       },
@@ -3066,13 +3077,8 @@
       },
       {
         "type": "trend",
-        "tag": "#CRYARS",
-        "url": "https://x.com/search?q=%23CRYARS&src=trend_click"
-      },
-      {
-        "type": "trend",
-        "tag": "Rashford",
-        "url": "https://x.com/search?q=Rashford&src=trend_click"
+        "tag": "Pastor Bolaji",
+        "url": "https://x.com/search?q=Pastor%20Bolaji&src=trend_click"
       },
       {
         "type": "trend",
@@ -3081,28 +3087,8 @@
       },
       {
         "type": "trend",
-        "tag": "Pastor Bolaji",
-        "url": "https://x.com/search?q=Pastor%20Bolaji&src=trend_click"
-      },
-      {
-        "type": "trend",
         "tag": "Madueke",
         "url": "https://x.com/search?q=Madueke&src=trend_click"
-      },
-      {
-        "type": "trend",
-        "tag": "Dowman",
-        "url": "https://x.com/search?q=Dowman&src=trend_click"
-      },
-      {
-        "type": "trend",
-        "tag": "Saliba",
-        "url": "https://x.com/search?q=Saliba&src=trend_click"
-      },
-      {
-        "type": "trend",
-        "tag": "Odegaard",
-        "url": "https://x.com/search?q=Odegaard&src=trend_click"
       },
       {
         "type": "trend",
@@ -3111,28 +3097,43 @@
       },
       {
         "type": "trend",
+        "tag": "#CRYARS",
+        "url": "https://x.com/search?q=%23CRYARS&src=trend_click"
+      },
+      {
+        "type": "trend",
+        "tag": "Odegaard",
+        "url": "https://x.com/search?q=Odegaard&src=trend_click"
+      },
+      {
+        "type": "trend",
+        "tag": "9ice",
+        "url": "https://x.com/search?q=9ice&src=trend_click"
+      },
+      {
+        "type": "trend",
+        "tag": "Dowman",
+        "url": "https://x.com/search?q=Dowman&src=trend_click"
+      },
+      {
+        "type": "trend",
         "tag": "Disasi",
         "url": "https://x.com/search?q=Disasi&src=trend_click"
       },
       {
         "type": "trend",
-        "tag": "#MUNNFO",
-        "url": "https://x.com/search?q=%23MUNNFO&src=trend_click"
+        "tag": "Rashford",
+        "url": "https://x.com/search?q=Rashford&src=trend_click"
       },
       {
         "type": "trend",
-        "tag": "Joao Pedro",
-        "url": "https://x.com/search?q=Joao%20Pedro&src=trend_click"
+        "tag": "Saliba",
+        "url": "https://x.com/search?q=Saliba&src=trend_click"
       },
       {
         "type": "trend",
-        "tag": "Dorgu",
-        "url": "https://x.com/search?q=Dorgu&src=trend_click"
-      },
-      {
-        "type": "trend",
-        "tag": "Nottingham Forest",
-        "url": "https://x.com/search?q=Nottingham%20Forest&src=trend_click"
+        "tag": "Rockets",
+        "url": "https://x.com/search?q=Rockets&src=trend_click"
       },
       {
         "type": "trend",
@@ -3141,33 +3142,48 @@
       },
       {
         "type": "trend",
-        "tag": "Chelsea",
-        "url": "https://x.com/search?q=Chelsea&src=trend_click"
+        "tag": "Skelly",
+        "url": "https://x.com/search?q=Skelly&src=trend_click"
       },
       {
         "type": "trend",
-        "tag": "Fofana",
-        "url": "https://x.com/search?q=Fofana&src=trend_click"
+        "tag": "Chiefs",
+        "url": "https://x.com/search?q=Chiefs&src=trend_click"
       },
       {
         "type": "trend",
-        "tag": "Mbeumo",
-        "url": "https://x.com/search?q=Mbeumo&src=trend_click"
+        "tag": "Body of Christ",
+        "url": "https://x.com/search?q=Body%20of%20Christ&src=trend_click"
       },
       {
         "type": "trend",
-        "tag": "Dalot",
-        "url": "https://x.com/search?q=Dalot&src=trend_click"
+        "tag": "49ers",
+        "url": "https://x.com/search?q=49ers&src=trend_click"
       },
       {
         "type": "trend",
-        "tag": "#GGMU",
-        "url": "https://x.com/search?q=%23GGMU&src=trend_click"
+        "tag": "Noni",
+        "url": "https://x.com/search?q=Noni&src=trend_click"
       },
       {
         "type": "trend",
-        "tag": "Lammens",
-        "url": "https://x.com/search?q=Lammens&src=trend_click"
+        "tag": "Trossard",
+        "url": "https://x.com/search?q=Trossard&src=trend_click"
+      },
+      {
+        "type": "trend",
+        "tag": "Martinelli",
+        "url": "https://x.com/search?q=Martinelli&src=trend_click"
+      },
+      {
+        "type": "trend",
+        "tag": "Zubimendi",
+        "url": "https://x.com/search?q=Zubimendi&src=trend_click"
+      },
+      {
+        "type": "trend",
+        "tag": "Rochas",
+        "url": "https://x.com/search?q=Rochas&src=trend_click"
       }
     ],
     "naija_creators": [
@@ -3244,16 +3260,16 @@
         "thumbnail": "https://i.ytimg.com/vi/AOW50k6qhkc/mqdefault.jpg"
       },
       {
-        "title": "WHAT NEXT 2 - Latest Yoruba Movie 2026 Drama | Odunlade Adekola, Tunde Aderinoye | Anike Ami",
-        "channel": "OAFP TV",
-        "url": "https://youtube.com/watch?v=-wfN5Pm-Ass",
-        "thumbnail": "https://i.ytimg.com/vi/-wfN5Pm-Ass/mqdefault.jpg"
-      },
-      {
         "title": "IYAWO ALHAJI (The Reckoning) - Mobimpe , Odunlade Adekola , Mide Martins , Lateef Adedimeji , Itele",
         "channel": "Mobimpe Tv",
         "url": "https://youtube.com/watch?v=PWYA1uuECzo",
         "thumbnail": "https://i.ytimg.com/vi/PWYA1uuECzo/mqdefault.jpg"
+      },
+      {
+        "title": "WHAT NEXT 2 - Latest Yoruba Movie 2026 Drama | Odunlade Adekola, Tunde Aderinoye | Anike Ami",
+        "channel": "OAFP TV",
+        "url": "https://youtube.com/watch?v=-wfN5Pm-Ass",
+        "thumbnail": "https://i.ytimg.com/vi/-wfN5Pm-Ass/mqdefault.jpg"
       },
       {
         "title": "12 DETTY DATES (NIGERIAN MOVIES 2026 LATEST FULL MOVIE ) - MICHAEL DAPPA, SOPHIA CHISOM (SOSO)",

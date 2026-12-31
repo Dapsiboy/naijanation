@@ -188,10 +188,10 @@ function fillEvents(items) {
   box.appendChild(frag);
 }
 
-// ─── World Cup fixtures ───────────────────────────────────────────────────────
+// ─── EPL fixtures & standings ─────────────────────────────────────────────────
 
 function fillFixtures(fixtures) {
-  const box = document.getElementById("wc-fixtures");
+  const box = document.getElementById("epl-fixtures");
   box.innerHTML = "";
   if (!fixtures?.length) {
     box.appendChild(el("div", "empty", "No fixtures data available right now."));
@@ -200,22 +200,24 @@ function fillFixtures(fixtures) {
   const frag = document.createDocumentFragment();
   fixtures.forEach(f => {
     const card = f.url ? link(f.url, "fixture-card") : el("div", "fixture-card");
-    const isLive    = !f.completed && f.home_score !== "";
+    const isLive    = !f.completed && f.home_score !== "" && f.home_score !== "0" && f.status !== "Scheduled";
     const isDone    = f.completed;
     const statusCls = isLive ? "fixture-status--live" : isDone ? "fixture-status--done" : "";
 
     card.innerHTML = `
       <div class="fixture-teams">
         <div class="fixture-team">
+          ${f.home_logo ? `<img class="fixture-logo" src="${f.home_logo}" alt="" loading="lazy" />` : ""}
           <span class="fixture-name">${f.home}</span>
-          <span class="fixture-score">${f.home_score !== "" ? f.home_score : "-"}</span>
+          <span class="fixture-score">${f.completed || isLive ? f.home_score : "-"}</span>
         </div>
         <div class="fixture-mid">
           <span class="fixture-status ${statusCls}">${f.status || "vs"}</span>
         </div>
         <div class="fixture-team fixture-team--away">
-          <span class="fixture-score">${f.away_score !== "" ? f.away_score : "-"}</span>
+          <span class="fixture-score">${f.completed || isLive ? f.away_score : "-"}</span>
           <span class="fixture-name">${f.away}</span>
+          ${f.away_logo ? `<img class="fixture-logo" src="${f.away_logo}" alt="" loading="lazy" />` : ""}
         </div>
       </div>
       ${f.venue ? `<div class="fixture-meta">${f.venue}</div>` : ""}
@@ -224,6 +226,35 @@ function fillFixtures(fixtures) {
     frag.appendChild(card);
   });
   box.appendChild(frag);
+}
+
+function fillStandings(table) {
+  const box = document.getElementById("epl-standings");
+  if (!box) return;
+  box.innerHTML = "";
+  if (!table?.length) {
+    box.innerHTML = `<tbody><tr><td colspan="10" class="empty">No league table available right now.</td></tr></tbody>`;
+    return;
+  }
+  const head = `
+    <thead>
+      <tr>
+        <th>#</th><th class="epl-table-team">Team</th><th>P</th><th>W</th>
+        <th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th>
+      </tr>
+    </thead>`;
+  const rows = table.map(t => `
+    <tr>
+      <td>${t.rank}</td>
+      <td class="epl-table-team">
+        ${t.logo ? `<img class="epl-table-logo" src="${t.logo}" alt="" loading="lazy" />` : ""}
+        <span>${t.team}</span>
+      </td>
+      <td>${t.played}</td><td>${t.won}</td><td>${t.drawn}</td><td>${t.lost}</td>
+      <td>${t.gf}</td><td>${t.ga}</td><td>${t.gd > 0 ? "+" + t.gd : t.gd}</td>
+      <td><strong>${t.points}</strong></td>
+    </tr>`).join("");
+  box.innerHTML = head + `<tbody>${rows}</tbody>`;
 }
 
 // ─── Trending ─────────────────────────────────────────────────────────────────
@@ -516,9 +547,11 @@ async function load() {
     fillGrid("finance-grid",   data.finance_news,    "No finance news available.");
     fillEvents(data.events);
 
-    const wc = data.worldcup || {};
-    fillFixtures(wc.fixtures);
-    fillGrid("wc-grid", wc.news, "No World Cup news available.");
+    const epl = data.epl || {};
+    fillFixtures(epl.fixtures);
+    fillStandings(epl.standings);
+    fillGrid("epl-grid", epl.news, "No Premier League news available.");
+    fillGrid("epl-transfers-grid", epl.transfers, "No transfer news available right now.");
 
     const t = data.trending || {};
     fillXTrending(t.x_trending);

@@ -444,6 +444,60 @@ main {
   text-align: center;
 }
 
+.fixture-logo {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  margin-bottom: 0.2rem;
+}
+
+/* ── EPL league table ── */
+.epl-table-wrap {
+  overflow-x: auto;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.epl-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.epl-table th, .epl-table td {
+  padding: 0.55rem 0.6rem;
+  text-align: center;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+
+.epl-table th {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  color: var(--text-muted);
+}
+
+.epl-table tr:last-child td { border-bottom: none; }
+
+.epl-table-team {
+  text-align: left !important;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.epl-table-logo {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 /* ── Tech layout ── */
 .tech-layout {
   display: grid;

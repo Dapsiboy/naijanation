@@ -48,20 +48,30 @@ TECH_FEEDS = {
     "Hacker News":      "https://hnrss.org/frontpage",
 }
 
-WORLDCUP_FEEDS = {
-    "BBC Sport WC":   "https://feeds.bbci.co.uk/sport/football/world-cup/rss.xml",
+EPL_FEEDS = {
+    "BBC Sport PL":   "https://feeds.bbci.co.uk/sport/football/premier-league/rss.xml",
+    "Football365":    "https://www.football365.com/feed",
+    "90min":          "https://www.90min.com/posts.rss",
     "Sky Sports":     "https://www.skysports.com/rss/12040",
+    "The Standard":   "https://www.standard.co.uk/sport/football/rss",
+    "talkSPORT":      "https://talksport.com/feed/",
     "ESPN Soccer":    "https://www.espn.com/espn/rss/soccer/news",
-    "AP Sports":      "https://apnews.com/hub/sports?format=rss",
     "Completesports": "https://www.completesports.com/feed/",
 }
 
-WC_KEYWORDS = [
-    "world cup", "fifa 2026", "wc2026", "wc 2026", "group stage",
-    "knockout", "quarter-final", "semi-final", "golden boot",
-    "world cup 2026", "canada mexico usa", "usa 2026", "super eagles wc",
-    "round of 16", "group a", "group b", "group c", "group d",
-    "group e", "group f", "group g", "group h",
+EPL_TRANSFER_FEEDS = {
+    "Sky Sports Transfer Centre": "https://www.skysports.com/rss/12691",
+    "Mirror Transfers":           "https://www.mirror.co.uk/sport/football/transfer-news/?service=rss",
+    "The Sun Transfers":          "https://www.thesun.co.uk/sport/football/transfer-news/feed/",
+}
+
+EPL_KEYWORDS = [
+    "premier league", "epl", "arsenal", "chelsea", "liverpool", "man utd",
+    "manchester united", "manchester city", "man city", "tottenham", "spurs",
+    "newcastle", "aston villa", "west ham", "brighton", "wolves", "everton",
+    "crystal palace", "fulham", "brentford", "nottingham forest", "bournemouth",
+    "leeds united", "burnley", "sunderland", "ipswich town", "hull city",
+    "coventry city", "wsl",
 ]
 
 FINANCE_FEEDS = {
@@ -128,6 +138,10 @@ EVENT_KEYWORDS = [
 ]
 
 UA = "NaijaNation/1.0 (news aggregator)"
+
+# ESPN's edge blocks the custom UA above with a 403; it only accepts a
+# browser-like one. Used for the ESPN scoreboard/standings calls below.
+ESPN_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 
 # ─── HELPERS ──────────────────────────────────────────────────────────────────
 
@@ -351,38 +365,90 @@ def fetch_naija_creators():
     return items[:25]
 
 
-def fetch_wc_fixtures():
+def fetch_epl_fixtures():
+    """Pulls EPL scoreboard day-by-day (the ESPN range query 400s across a
+    year boundary and is flaky generally) for a window around today, covering
+    both recent results and upcoming matches."""
+    fixtures = []
+    today = datetime.now(timezone.utc)
+    days = [today + timedelta(days=d) for d in range(-7, 11)]
+    for day in days:
+        try:
+            r = requests.get(
+                "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
+                params={"dates": day.strftime("%Y%m%d")},
+                headers={"User-Agent": ESPN_UA}, timeout=10,
+            )
+            for event in r.json().get("events", []):
+                comp = event.get("competitions", [{}])[0]
+                comps = comp.get("competitors", [])
+                if len(comps) < 2:
+                    continue
+                home = next((c for c in comps if c.get("homeAway") == "home"), comps[0])
+                away = next((c for c in comps if c.get("homeAway") == "away"), comps[1])
+                status = comp.get("status", {})
+                fixtures.append({
+                    "home":       home.get("team", {}).get("displayName", ""),
+                    "home_abbr":  home.get("team", {}).get("abbreviation", ""),
+                    "home_score": home.get("score", ""),
+                    "home_logo":  (home.get("team", {}).get("logo", "")),
+                    "away":       away.get("team", {}).get("displayName", ""),
+                    "away_abbr":  away.get("team", {}).get("abbreviation", ""),
+                    "away_score": away.get("score", ""),
+                    "away_logo":  (away.get("team", {}).get("logo", "")),
+                    "status":     status.get("type", {}).get("shortDetail", ""),
+                    "completed":  status.get("type", {}).get("completed", False),
+                    "date":       event.get("date", ""),
+                    "venue":      comp.get("venue", {}).get("fullName", ""),
+                    "url":        (event.get("links") or [{}])[0].get("href", ""),
+                })
+        except Exception as e:
+            print(f"  [ERR] EPL Fixtures ({day.strftime('%Y-%m-%d')}): {e}")
+        time.sleep(0.15)
+
+    # de-dupe (ESPN can return the same fixture from adjacent date queries)
+    seen = set()
+    unique = []
+    for f in fixtures:
+        key = (f["home"], f["away"], f["date"])
+        if key not in seen:
+            seen.add(key)
+            unique.append(f)
+    unique.sort(key=lambda f: f["date"])
+    print(f"  [OK ] EPL Fixtures: {len(unique)} matches")
+    return unique
+
+
+def fetch_epl_standings():
     try:
         r = requests.get(
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard",
-            headers={"User-Agent": UA}, timeout=10,
+            "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
+            headers={"User-Agent": ESPN_UA}, timeout=10,
         )
-        fixtures = []
-        for event in r.json().get("events", []):
-            comp = event.get("competitions", [{}])[0]
-            comps = comp.get("competitors", [])
-            if len(comps) < 2:
-                continue
-            home = next((c for c in comps if c.get("homeAway") == "home"), comps[0])
-            away = next((c for c in comps if c.get("homeAway") == "away"), comps[1])
-            status = comp.get("status", {})
-            fixtures.append({
-                "home":       home.get("team", {}).get("displayName", ""),
-                "home_abbr":  home.get("team", {}).get("abbreviation", ""),
-                "home_score": home.get("score", ""),
-                "away":       away.get("team", {}).get("displayName", ""),
-                "away_abbr":  away.get("team", {}).get("abbreviation", ""),
-                "away_score": away.get("score", ""),
-                "status":     status.get("type", {}).get("shortDetail", ""),
-                "completed":  status.get("type", {}).get("completed", False),
-                "date":       event.get("date", ""),
-                "venue":      comp.get("venue", {}).get("fullName", ""),
-                "url":        (event.get("links") or [{}])[0].get("href", ""),
+        entries = r.json()["children"][0]["standings"]["entries"]
+        table = []
+        for e in entries:
+            stats = {s["name"]: s.get("value") for s in e.get("stats", [])}
+            team = e.get("team", {})
+            table.append({
+                "rank":   int(stats.get("rank", 0) or 0),
+                "team":   team.get("displayName", ""),
+                "abbr":   team.get("abbreviation", ""),
+                "logo":   (team.get("logos") or [{}])[0].get("href", ""),
+                "played": int(stats.get("gamesPlayed", 0) or 0),
+                "won":    int(stats.get("wins", 0) or 0),
+                "drawn":  int(stats.get("ties", 0) or 0),
+                "lost":   int(stats.get("losses", 0) or 0),
+                "gf":     int(stats.get("pointsFor", 0) or 0),
+                "ga":     int(stats.get("pointsAgainst", 0) or 0),
+                "gd":     int(stats.get("pointDifferential", 0) or 0),
+                "points": int(stats.get("points", 0) or 0),
             })
-        print(f"  [OK ] WC Fixtures: {len(fixtures)} matches")
-        return fixtures
+        table.sort(key=lambda t: t["rank"])
+        print(f"  [OK ] EPL Standings: {len(table)} teams")
+        return table
     except Exception as e:
-        print(f"  [ERR] WC Fixtures: {e}")
+        print(f"  [ERR] EPL Standings: {e}")
         return []
 
 
@@ -477,20 +543,30 @@ def main():
     football_news = football_news[:60]
     print(f"  [--] {len(football_news)} football articles")
 
-    print("\n── World Cup 2026 ──")
-    wc_raw = []
-    for name, url in WORLDCUP_FEEDS.items():
-        wc_raw.extend(fetch_feed(name, url, limit=15))
+    print("\n── English Premier League ──")
+    epl_raw = []
+    for name, url in EPL_FEEDS.items():
+        epl_raw.extend(fetch_feed(name, url, limit=15))
         time.sleep(0.4)
-    wc_news = []
-    for a in wc_raw:
+    epl_news = []
+    for a in epl_raw:
         text = (a["title"] + " " + a.get("summary", "")).lower()
-        if a["source"] == "BBC Sport WC" or any(kw in text for kw in WC_KEYWORDS):
-            wc_news.append(a)
-    wc_news.sort(key=lambda x: x["published"], reverse=True)
-    wc_news = wc_news[:50]
-    wc_fixtures = fetch_wc_fixtures()
-    print(f"  [--] {len(wc_news)} WC articles, {len(wc_fixtures)} fixtures")
+        if a["source"] == "BBC Sport PL" or any(kw in text for kw in EPL_KEYWORDS):
+            epl_news.append(a)
+    epl_news.sort(key=lambda x: x["published"], reverse=True)
+    epl_news = epl_news[:50]
+
+    epl_transfers = []
+    for name, url in EPL_TRANSFER_FEEDS.items():
+        epl_transfers.extend(fetch_feed(name, url, limit=15))
+        time.sleep(0.4)
+    epl_transfers.sort(key=lambda x: x["published"], reverse=True)
+    epl_transfers = epl_transfers[:40]
+
+    epl_fixtures = fetch_epl_fixtures()
+    epl_standings = fetch_epl_standings()
+    print(f"  [--] {len(epl_news)} EPL articles, {len(epl_transfers)} transfer stories, "
+          f"{len(epl_fixtures)} fixtures, {len(epl_standings)} table rows")
 
     print("\n── Editorials ──")
     editorial_news = []
@@ -540,9 +616,11 @@ def main():
         "tech_news": tech_news,
         "events": events,
         "football_news": football_news,
-        "worldcup": {
-            "news": wc_news,
-            "fixtures": wc_fixtures,
+        "epl": {
+            "news": epl_news,
+            "transfers": epl_transfers,
+            "fixtures": epl_fixtures,
+            "standings": epl_standings,
         },
         "editorial_news": editorial_news,
         "finance_news": finance_news,

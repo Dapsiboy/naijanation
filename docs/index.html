@@ -67,7 +67,7 @@
       {"@type": "SiteNavigationElement", "position": 1,  "name": "General News",          "url": "https://naijadigest.ng/#news"},
       {"@type": "SiteNavigationElement", "position": 2,  "name": "Naija Tech News",       "url": "https://naijadigest.ng/#tech"},
       {"@type": "SiteNavigationElement", "position": 3,  "name": "Football",              "url": "https://naijadigest.ng/#football"},
-      {"@type": "SiteNavigationElement", "position": 4,  "name": "World Cup 2026",        "url": "https://naijadigest.ng/#worldcup"},
+      {"@type": "SiteNavigationElement", "position": 4,  "name": "English Premier League", "url": "https://naijadigest.ng/#epl"},
       {"@type": "SiteNavigationElement", "position": 5,  "name": "Editorials & Opinion",  "url": "https://naijadigest.ng/#editorials"},
       {"@type": "SiteNavigationElement", "position": 6,  "name": "Investment & Stocks",   "url": "https://naijadigest.ng/#finance"},
       {"@type": "SiteNavigationElement", "position": 7,  "name": "Live TV",               "url": "https://naijadigest.ng/#livetv"},
@@ -122,7 +122,7 @@
     <button class="tab-btn active" data-tab="news"     role="tab">📰 General News</button>
     <button class="tab-btn"        data-tab="tech"     role="tab">💻 Naija Tech News</button>
     <button class="tab-btn"        data-tab="football" role="tab">⚽ Football</button>
-    <button class="tab-btn"        data-tab="worldcup" role="tab">🏆 World Cup 2026</button>
+    <button class="tab-btn"        data-tab="epl" role="tab">🦁 Premier League</button>
     <button class="tab-btn"        data-tab="editorials" role="tab">✍️ Editorials</button>
     <button class="tab-btn"        data-tab="finance"  role="tab">📈 Investment &amp; Stocks</button>
     <button class="tab-btn"        data-tab="livetv"   role="tab">📺 Live TV</button>
@@ -191,18 +191,24 @@
       <div id="football-grid" class="card-grid"></div>
     </section>
 
-    <!-- ── World Cup 2026 ── -->
-    <section id="tab-worldcup" class="tab-panel" role="tabpanel">
+    <!-- ── English Premier League ── -->
+    <section id="tab-epl" class="tab-panel" role="tabpanel">
       <div class="wc-hero">
         <div class="wc-hero-text">
-          <h2>🏆 FIFA World Cup 2026</h2>
-          <p>USA &nbsp;·&nbsp; Canada &nbsp;·&nbsp; Mexico</p>
+          <h2>🦁 English Premier League</h2>
+          <p>2026&#8211;27 Season</p>
         </div>
       </div>
-      <h2 class="section-heading" style="margin-top:1.5rem">Today's Fixtures &amp; Scores</h2>
-      <div id="wc-fixtures" class="fixtures-strip"></div>
-      <h2 class="section-heading" style="margin-top:1.5rem">Latest News, Gossip &amp; Analysis</h2>
-      <div id="wc-grid" class="card-grid"></div>
+      <h2 class="section-heading" style="margin-top:1.5rem">Latest Scores &amp; Upcoming Fixtures</h2>
+      <div id="epl-fixtures" class="fixtures-strip"></div>
+      <h2 class="section-heading" style="margin-top:1.5rem">League Table</h2>
+      <div class="epl-table-wrap">
+        <table id="epl-standings" class="epl-table"></table>
+      </div>
+      <h2 class="section-heading" style="margin-top:1.5rem">Match Analysis, Predictions &amp; News</h2>
+      <div id="epl-grid" class="card-grid"></div>
+      <h2 class="section-heading" style="margin-top:1.5rem">Latest Transfer News</h2>
+      <div id="epl-transfers-grid" class="card-grid"></div>
     </section>
 
     <!-- ── Editorials ── -->
